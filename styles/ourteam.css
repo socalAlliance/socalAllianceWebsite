@@ -3,29 +3,113 @@
    keeping navbar and footer styles unchanged
    Fonts: Tilt Warp (titles), Instrument Sans (body)
    ===================================================== */
-:root{
-  --bar-gradient: linear-gradient(90deg, rgba(249,203,34,0.9) 23%, rgba(239,118,22,0.9) 50%, rgba(240,17,95,0.9) 77%);
+:root {
+  --bar-gradient: linear-gradient(
+    90deg,
+    rgba(249, 203, 34, 0.9) 23%,
+    rgba(239, 118, 22, 0.9) 50%,
+    rgba(240, 17, 95, 0.9) 77%
+  );
 }
 
 /* Base */
-html,body{background:#000;color:#fff;font-family:'Instrument Sans',sans-serif;overflow-x:hidden;margin:0}
-img{max-width:100%;height:auto}
+html,
+body {
+  background: #000;
+  color: #fff;
+  font-family: "Instrument Sans", sans-serif;
+  overflow-x: hidden;
+  margin: 0;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
 
 /* ------ Generic containers ------ */
-.container{width:min(1100px,90vw);margin:0 auto}
-.gradient-rule{height:6px;background:var(--bar-gradient);border-radius:1000px;width:100%;position:absolute;left:0;bottom:0}
+.container {
+  width: min(1100px, 90vw);
+  margin: 0 auto;
+}
+.gradient-rule {
+  height: 6px;
+  background: var(--bar-gradient);
+  border-radius: 1000px;
+  width: 100%;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+}
 
 /* ------ Section shells (shared) ------ */
-.section{position:relative;min-height:640px;display:flex;align-items:center;justify-content:center;padding:96px 0}
-.section .section-bg{position:absolute;inset:0;background: #111 center/cover no-repeat;z-index:0}
-.section .section-bg{background-image:var(--bg)}
-.section .section-overlay{position:absolute;inset:0;background:linear-gradient(360deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.75) 50%,#000 100%);z-index:1}
-.section .section-title{font-family:'Tilt Warp',sans-serif;font-weight:400;font-size:48px;white-space:normal;position:relative;display:inline-block;padding-bottom:.5rem;margin:0 0 1rem}
-.section .section-title::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:var(--bar-gradient);border-radius:1000px}
-.section .section-copy{font-size:18px;line-height:1.55;opacity:.95;margin:0;max-width:720px}
-.section .left{margin-left:0;text-align:left}
-.section .center{text-align:center;margin-left:auto;margin-right:auto}
-.section > .container{position:relative;z-index:2}
+.section {
+  position: relative;
+  min-height: 640px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 96px 0;
+}
+.section .section-bg {
+  position: absolute;
+  inset: 0;
+  background: #111 center/cover no-repeat;
+  z-index: 0;
+}
+.section .section-bg {
+  background-image: var(--bg);
+}
+.section .section-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    360deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.75) 50%,
+    #000 100%
+  );
+  z-index: 1;
+}
+.section .section-title {
+  font-family: "Tilt Warp", sans-serif;
+  font-weight: 400;
+  font-size: 48px;
+  white-space: normal;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.5rem;
+  margin: 0 0 1rem;
+}
+.section .section-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 10px;
+  background: var(--bar-gradient);
+  border-radius: 1000px;
+}
+.section .section-copy {
+  font-size: 18px;
+  line-height: 1.55;
+  opacity: 0.95;
+  margin: 0;
+  max-width: 720px;
+}
+.section .left {
+  margin-left: 0;
+  text-align: left;
+}
+.section .center {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+.section > .container {
+  position: relative;
+  z-index: 2;
+}
 
 /* === OUR TEAM (Hero Section — Figma Accurate) === */
 .hero {
@@ -34,7 +118,7 @@ img{max-width:100%;height:auto}
   align-items: center;
   justify-content: flex-start;
   height: 700px;
-  background: url('../images/Banner.png') center/cover no-repeat;
+  background: url("../images/Banner.png") center/cover no-repeat;
   color: #fff;
   overflow: hidden;
 }
@@ -46,11 +130,11 @@ img{max-width:100%;height:auto}
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(0, 0, 0, 0.95) 0%,   /* strong black on left */
-    rgba(0, 0, 0, 0.75) 25%,  /* smooth fade */
-    rgba(0, 0, 0, 0.4) 50%,   /* softer mid fade */
-    rgba(0, 0, 0, 0.1) 75%,   /* almost clear */
-    rgba(0, 0, 0, 0) 100%     /* fully clear on right */
+    rgba(0, 0, 0, 0.95) 0%,
+    /* strong black on left */ rgba(0, 0, 0, 0.75) 25%,
+    /* smooth fade */ rgba(0, 0, 0, 0.4) 50%,
+    /* softer mid fade */ rgba(0, 0, 0, 0.1) 75%,
+    /* almost clear */ rgba(0, 0, 0, 0) 100% /* fully clear on right */
   );
   z-index: 1;
 }
@@ -71,7 +155,7 @@ img{max-width:100%;height:auto}
 
 /* TITLE */
 .hero .section-title {
-  font-family: 'Tilt Warp', sans-serif;
+  font-family: "Tilt Warp", sans-serif;
   font-size: 2.8rem;
   font-weight: 700;
   margin-bottom: 1rem;
@@ -88,16 +172,16 @@ img{max-width:100%;height:auto}
   width: 100%;
   background: linear-gradient(
     90deg,
-    rgba(249,203,34,0.9) 23%,
-    rgba(239,118,22,0.9) 50%,
-    rgba(240,17,95,0.9) 77%
+    rgba(249, 203, 34, 0.9) 23%,
+    rgba(239, 118, 22, 0.9) 50%,
+    rgba(240, 17, 95, 0.9) 77%
   );
   border-radius: 1000px;
 }
 
 /* BODY TEXT */
 .hero .section-copy {
-  font-family: 'Instrument Sans', sans-serif;
+  font-family: "Instrument Sans", sans-serif;
   font-size: 1rem;
   line-height: 1.6;
   opacity: 0.95;
@@ -156,7 +240,7 @@ img{max-width:100%;height:auto}
 
 /* Title styling */
 .qualifications .section-title {
-  font-family: 'Tilt Warp', sans-serif;
+  font-family: "Tilt Warp", sans-serif;
   font-size: 2rem;
   font-weight: 700;
   margin-bottom: 2rem;
@@ -173,9 +257,9 @@ img{max-width:100%;height:auto}
   width: 100%;
   background: linear-gradient(
     90deg,
-    rgba(249,203,34,0.9),
-    rgba(239,118,22,0.9),
-    rgba(240,17,95,0.9)
+    rgba(249, 203, 34, 0.9),
+    rgba(239, 118, 22, 0.9),
+    rgba(240, 17, 95, 0.9)
   );
   border-radius: 1000px;
 }
@@ -211,7 +295,9 @@ img{max-width:100%;height:auto}
   border: 3px solid #ff007f;
   border-radius: 16px;
   background: transparent;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .qualifications-cards .card:hover {
@@ -256,7 +342,7 @@ img{max-width:100%;height:auto}
   align-items: flex-start; /* moves content upward */
   justify-content: flex-end; /* moves content to the right side */
   min-height: 700px;
-  background: url('../images/Scateam.png') center/cover no-repeat;
+  background: url("../images/Scateam.png") center/cover no-repeat;
   color: #fff;
   overflow: hidden;
   padding: 5rem 6rem 3rem 2rem; /* spacing top-right-bottom-left */
@@ -269,10 +355,10 @@ img{max-width:100%;height:auto}
   inset: 0;
   background: linear-gradient(
     to bottom,
-    rgba(0, 0, 0, 0.85) 0%,   /* dark at top */
-    rgba(0, 0, 0, 0.4) 40%,   /* mid fade */
-    rgba(0, 0, 0, 0.1) 80%,   /* light near bottom */
-    rgba(0, 0, 0, 0) 100%     /* clear bottom */
+    rgba(0, 0, 0, 0.85) 0%,
+    /* dark at top */ rgba(0, 0, 0, 0.4) 40%,
+    /* mid fade */ rgba(0, 0, 0, 0.1) 80%,
+    /* light near bottom */ rgba(0, 0, 0, 0) 100% /* clear bottom */
   );
   z-index: 1;
 }
@@ -280,11 +366,11 @@ img{max-width:100%;height:auto}
 /* Put the content box in the top-right corner */
 .provide .provide-inner {
   position: absolute !important;
-  top: clamp(48px, 8vh, 96px) !important;         /* raise up a bit */
-  right: clamp(24px, 5vw, 96px) !important;       /* hug the right */
-  max-width: min(720px, 90vw) !important;         /* keep tidy width */
-  text-align: right !important;                   /* right-align text */
-  margin: 0 !important;                           /* cancel centering from .container */
+  top: clamp(48px, 8vh, 96px) !important; /* raise up a bit */
+  right: clamp(24px, 5vw, 96px) !important; /* hug the right */
+  max-width: min(720px, 90vw) !important; /* keep tidy width */
+  text-align: right !important; /* right-align text */
+  margin: 0 !important; /* cancel centering from .container */
   padding: 0 !important;
   z-index: 2 !important;
 }
@@ -307,9 +393,9 @@ img{max-width:100%;height:auto}
   width: 100%; /* extend fully under the title */
   background: linear-gradient(
     90deg,
-    rgba(249,203,34,0.9) 0%,
-    rgba(239,118,22,0.9) 50%,
-    rgba(240,17,95,0.9) 100%
+    rgba(249, 203, 34, 0.9) 0%,
+    rgba(239, 118, 22, 0.9) 50%,
+    rgba(240, 17, 95, 0.9) 100%
   );
   border-radius: 1000px;
 }
@@ -351,17 +437,32 @@ img{max-width:100%;height:auto}
 }
 
 /* ------ Responsive tweaks ------ */
-@media (max-width:900px){
-  .section{min-height:560px;padding:80px 0}
-  .section .section-title{font-size:36px}
-  .hero .section-title{font-size:32px}
+@media (max-width: 900px) {
+  .section {
+    min-height: 560px;
+    padding: 80px 0;
+  }
+  .section .section-title {
+    font-size: 36px;
+  }
+  .hero .section-title {
+    font-size: 32px;
+  }
 }
 
-@media (max-width:600px){
-  .section{padding:64px 0}
-  .section .section-title{font-size:30px}
-  .section .section-copy{font-size:16px}
-  .cards-viewport{height:460px}
+@media (max-width: 600px) {
+  .section {
+    padding: 64px 0;
+  }
+  .section .section-title {
+    font-size: 30px;
+  }
+  .section .section-copy {
+    font-size: 16px;
+  }
+  .cards-viewport {
+    height: 460px;
+  }
 }
 
 .stats-section {
@@ -374,14 +475,14 @@ img{max-width:100%;height:auto}
   height: 6px; /* line thickness */
   background: linear-gradient(
     90deg,
-    rgba(249,203,34,0.9) 23%,
-    rgba(239,118,22,0.9) 50%,
-    rgba(240,17,95,0.9) 77%
+    rgba(249, 203, 34, 0.9) 23%,
+    rgba(239, 118, 22, 0.9) 50%,
+    rgba(240, 17, 95, 0.9) 77%
   );
   border-radius: 1000px;
 }
 .site-footer .logo {
-  background: url('../images/logo.png') center/cover no-repeat;
+  background: url("../images/logo.png") center/cover no-repeat;
 }
 .site-footer .footer-copy {
   font-size: 24px;

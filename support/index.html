@@ -1,294 +1,400 @@
-<!DOCTYPE html>
+<!doctype html>
 
 <html lang="en">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<!-- favicon (relative path, no leading slash) -->
-<link href="../images/logo.png" rel="icon" type="image/png"/>
-<!-- fonts -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans&amp;family=Tilt+Warp&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-65LTDNTZ16"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-65LTDNTZ16');
-</script>
-<link href="../styles/support.css" rel="stylesheet"/>
-<link href="../styles/nav.css" rel="stylesheet"/>
-<link href="../styles/footer.css" rel="stylesheet"/>
-</head>
-<body>
-<!-- NAV -->
-<header class="top-bar sca-nav" role="navigation">
-  <a class="logo-link" href="../index.html" aria-label="Home">
-    <div class="logo"></div>
-  </a>
-<button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav" style="position:relative;z-index:1000002;">
-  <span class="bar"></span>
-  <span class="bar"></span>
-  <span class="bar"></span>
-</button>
-<div class="nav-backdrop" hidden></div>
-<nav id="site-nav">
-  <a href="../about/index.html">ABOUT US</a>
-  <a href="../ourteam/index.html">OUR TEAM</a>
-  <a href="../projects/index.html">PROJECTS</a>
-  <a href="../support/index.html">SUPPORT US!</a>
-</nav>
-</header>
-<!-- WHY SUPPORT US -->
-<section class="support-why">
-<h2>WHY SUPPORT US?</h2>
-<p>In order to fulfill our mission of providing robotics resources to the community, we need funding from people who are also passionate about making this happen.</p>
-<p>Your support helps us keep programs running, fund competitions, and inspire the next generation of student engineers.</p>
-<p>Join our sponsors below in promoting more accessible robotics support and education to our community!</p>
-</section>
-<div class="gradient-bar separator"></div>
-<div class="stats-gradient"></div>
-<!-- HOW TO SUPPORT US -->
-<section class="support-how">
-<h2>HOW TO SUPPORT US</h2>
-<p>
-<strong>Monetary Support:</strong> Direct financial support will help support our Mentors and VEX U team with raw parts procurement, registration fees, competitions, and travel. Additionally, this allows us to provide more resources to the community through the production of educational resources and events.
-  </p>
-<p>
-<strong>Products &amp; Service:</strong> By donating products or services, you give students direct exposure to your brand and let them experience your offerings without worrying about cost. We can also showcase your products through reviews and recommend them to our community of teams and educators.
-  </p>
-<div class="support-buttons">
-<a href="https://www.paypal.com/donate/?hosted_button_id=GFZC2JXUR5NRQ" rel="noopener" target="_blank">
-<img alt="PayPal" src="../images/PayPal.png"/>
-</a>
-<a href="https://account.venmo.com/u/SCA_Robotics" rel="noopener" target="_blank">
-<img alt="Venmo" src="../images/venmo.png"/>
-</a>
-<!-- NEW GoFundMe BUTTON -->
-<a href="https://www.gofundme.com/f/support-scas-journey-to-worlds-2026" rel="noopener" target="_blank">
-<img alt="GoFundMe" src="../images/gofundme.png"/>
-</a>
-</div>
-<p>
-    Please contact us at <strong>socalalliancenonprofit@gmail.com</strong> for any clarifications and support tier benefits.
-  </p>
-</section>
-<div class="stats-gradient"></div>
-<section class="support-tiers-section">
-<h2 class="support-tiers-title">SUPPORT TIERS</h2>
-<div class="support-tiers">
-<div class="tier tier-pink">
-<h3>PINK TIER</h3>
-<p class="tier-amount">
-<span class="amount">$100+</span>
-<span class="tier-note">in money, products, and services</span>
-</p>
-<ul>
-<li>Your company logo on our website</li>
-<li>Your company logo on the VEX U team’s Worlds pit poster</li>
-</ul>
-</div>
-<div class="tier tier-amber">
-<h3>AMBER TIER</h3>
-<p class="tier-amount">
-<span class="amount">$500+</span>
-<span class="tier-note">in money, products, and services</span>
-</p>
-<ul>
-<li>Everything in previous tier</li>
-<li>Your company logo on the VEX U team’s robots as decal</li>
-<li>Social media shout-out</li>
-</ul>
-</div>
-<div class="tier tier-gold">
-<h3>GOLD TIER</h3>
-<p class="tier-amount">
-<span class="amount">$1000+</span>
-<span class="tier-note">in money, products, and services</span>
-</p>
-<ul>
-<li>Everything in previous tiers</li>
-<li>Your company featured in the VEX U team’s reveal videos</li>
-<li>Your company logo on the VEX U team’s merchandise</li>
-<li>Your company featured at all organized events</li>
-</ul>
-</div>
-<div class="tier tier-onyx">
-<h3>ONYX TIER</h3>
-<p class="tier-amount">
-<span class="amount">$2000+</span>
-<span class="tier-note">in money, products, and services</span>
-</p>
-<ul>
-<li>Everything in previous tiers</li>
-<li>Your company featured in all promotional material</li>
-</ul>
-</div>
-</div>
-</section>
-<footer class="site-footer">
-  <div class="footer-content">
-    <div class="footer-left">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <!-- favicon (relative path, no leading slash) -->
+    <link href="../images/logo.png" rel="icon" type="image/png" />
+    <!-- fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans&amp;family=Tilt+Warp&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Google tag (gtag.js) -->
+    <script
+      async=""
+      src="https://www.googletagmanager.com/gtag/js?id=G-65LTDNTZ16"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-65LTDNTZ16");
+    </script>
+    <link href="../styles/support.css" rel="stylesheet" />
+    <link href="../styles/nav.css" rel="stylesheet" />
+    <link href="../styles/footer.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <header class="top-bar sca-nav" role="navigation">
       <a class="logo-link" href="../index.html" aria-label="Home">
         <div class="logo"></div>
       </a>
-      <div>
-        <p class="footer-copy">© 2025 SoCal Alliance Robotics. All rights reserved.</p>
-        <p class="footer-sub">
-          SoCal Alliance Robotics is a 501(c)(3) nonprofit public benefit organization based in California that provides
-          robotics education to children of all communities. Contact socalalliancenonprofit@gmail.com for any other questions.
-        </p>
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-label="Menu"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        style="position: relative; z-index: 1000002"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <div class="nav-backdrop" hidden></div>
+      <nav id="site-nav">
+        <a href="../about/index.html">ABOUT US</a>
+        <a href="../ourteam/index.html">OUR TEAM</a>
+        <a href="../projects/index.html">PROJECTS</a>
+        <a href="../support/index.html">SUPPORT US!</a>
+      </nav>
+    </header>
+    <!-- WHY SUPPORT US -->
+    <section class="support-why">
+      <h2>WHY SUPPORT US?</h2>
+      <p>
+        In order to fulfill our mission of providing robotics resources to the
+        community, we need funding from people who are also passionate about
+        making this happen.
+      </p>
+      <p>
+        Your support helps us keep programs running, fund competitions, and
+        inspire the next generation of student engineers.
+      </p>
+      <p>
+        Join our sponsors below in promoting more accessible robotics support
+        and education to our community!
+      </p>
+    </section>
+    <div class="gradient-bar separator"></div>
+    <div class="stats-gradient"></div>
+    <!-- HOW TO SUPPORT US -->
+    <section class="support-how">
+      <h2>HOW TO SUPPORT US</h2>
+      <p>
+        <strong>Monetary Support:</strong> Direct financial support will help
+        support our Mentors and VEX U team with raw parts procurement,
+        registration fees, competitions, and travel. Additionally, this allows
+        us to provide more resources to the community through the production of
+        educational resources and events.
+      </p>
+      <p>
+        <strong>Products &amp; Service:</strong> By donating products or
+        services, you give students direct exposure to your brand and let them
+        experience your offerings without worrying about cost. We can also
+        showcase your products through reviews and recommend them to our
+        community of teams and educators.
+      </p>
+      <div class="support-buttons">
+        <a
+          href="https://www.paypal.com/donate/?hosted_button_id=GFZC2JXUR5NRQ"
+          rel="noopener"
+          target="_blank"
+        >
+          <img alt="PayPal" src="../images/PayPal.png" />
+        </a>
+        <a
+          href="https://account.venmo.com/u/SCA_Robotics"
+          rel="noopener"
+          target="_blank"
+        >
+          <img alt="Venmo" src="../images/venmo.png" />
+        </a>
+        <!-- NEW GoFundMe BUTTON -->
+        <a
+          href="https://www.gofundme.com/f/support-scas-journey-to-worlds-2026"
+          rel="noopener"
+          target="_blank"
+        >
+          <img alt="GoFundMe" src="../images/gofundme.png" />
+        </a>
       </div>
-    </div>
-
-    <div class="footer-center">
-      <a href="../support/index.html" aria-label="Donate now"><img class="donate-img" src="../images/Donatewhite.png" alt="Donate Now"></a>
-      <div class="footer-social" aria-label="Social links">
-        <a href="https://www.instagram.com/socal_robotics_alliance" target="_blank" rel="noopener" aria-label="Instagram">
-          <img src="../images/SCA_INSTwhite.png" alt="Instagram"></a>
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLScGGJLw2yV9QkPJk8zACn_MSqXgCfeg9FaOOrdy1TTCh5fFEg/viewform" target="_blank" rel="noopener" aria-label="Email">
-          <img src="../images/SCA_EMAILwhite.png" alt="Email"></a>
-        <a href="https://www.tiktok.com/@sca_vexu" target="_blank" rel="noopener" aria-label="TikTok">
-          <img src="../images/SCA_TIKTOKwhite.png" alt="TikTok"></a>
-        <a href="https://www.youtube.com/@SCA_ORG" target="_blank" rel="noopener" aria-label="YouTube">
-          <img src="../images/SCA_YOUTUBEwhite.png" alt="YouTube"></a>
+      <p>
+        Please contact us at
+        <strong>socalalliancenonprofit@gmail.com</strong> for any clarifications
+        and support tier benefits.
+      </p>
+    </section>
+    <div class="stats-gradient"></div>
+    <section class="support-tiers-section">
+      <h2 class="support-tiers-title">SUPPORT TIERS</h2>
+      <div class="support-tiers">
+        <div class="tier tier-pink">
+          <h3>PINK TIER</h3>
+          <p class="tier-amount">
+            <span class="amount">$100+</span>
+            <span class="tier-note">in money, products, and services</span>
+          </p>
+          <ul>
+            <li>Your company logo on our website</li>
+            <li>Your company logo on the VEX U team’s Worlds pit poster</li>
+          </ul>
+        </div>
+        <div class="tier tier-amber">
+          <h3>AMBER TIER</h3>
+          <p class="tier-amount">
+            <span class="amount">$500+</span>
+            <span class="tier-note">in money, products, and services</span>
+          </p>
+          <ul>
+            <li>Everything in previous tier</li>
+            <li>Your company logo on the VEX U team’s robots as decal</li>
+            <li>Social media shout-out</li>
+          </ul>
+        </div>
+        <div class="tier tier-gold">
+          <h3>GOLD TIER</h3>
+          <p class="tier-amount">
+            <span class="amount">$1000+</span>
+            <span class="tier-note">in money, products, and services</span>
+          </p>
+          <ul>
+            <li>Everything in previous tiers</li>
+            <li>Your company featured in the VEX U team’s reveal videos</li>
+            <li>Your company logo on the VEX U team’s merchandise</li>
+            <li>Your company featured at all organized events</li>
+          </ul>
+        </div>
+        <div class="tier tier-onyx">
+          <h3>ONYX TIER</h3>
+          <p class="tier-amount">
+            <span class="amount">$2000+</span>
+            <span class="tier-note">in money, products, and services</span>
+          </p>
+          <ul>
+            <li>Everything in previous tiers</li>
+            <li>Your company featured in all promotional material</li>
+          </ul>
+        </div>
       </div>
-    </div>
-  </div>
-</footer>
+    </section>
+    <footer class="site-footer">
+      <div class="footer-content">
+        <div class="footer-left">
+          <a class="logo-link" href="../index.html" aria-label="Home">
+            <div class="logo"></div>
+          </a>
+          <div>
+            <p class="footer-copy">
+              © 2025 SoCal Alliance Robotics. All rights reserved.
+            </p>
+            <p class="footer-sub">
+              SoCal Alliance Robotics is a 501(c)(3) nonprofit public benefit
+              organization based in California that provides robotics education
+              to children of all communities. Contact
+              socalalliancenonprofit@gmail.com for any other questions.
+            </p>
+          </div>
+        </div>
 
-<!-- Hide-on-scroll Nav Script -->
-<script>
-    (function(){
-      let lastY = window.scrollY;
-      const nav = document.querySelector('.top-bar');
-      window.addEventListener('scroll', () => {
-        const y = window.scrollY;
-        nav.classList.toggle('hidden', y > lastY && y > 100);
-        lastY = y;
-      });
-    })();
-  </script>
-<script>
-// clone your slides so the track is “logo1…logoN | logo1…logoN”
-;(function(){
-  const track = document.querySelector('.carousel-track');
-  // guard
-  if(!track) return;
-  // duplicate
-  track.innerHTML += track.innerHTML;
-  // manual buttons still work
-  const slides = Array.from(track.children);
-  let index = 0;
-  const gap = parseInt(getComputedStyle(track).gap) || 0;
-  function jump(dir){
-    // temporarily disable animation
-    track.style.animation = 'none';
-    // move index and compute offset
-    index = (index + dir + slides.length) % slides.length;
-    const step = slides[0].getBoundingClientRect().width + gap;
-    track.style.transform = `translateX(-${index * step}px)`;
-    // re-trigger CSS animation
-    void track.offsetWidth;
-    track.style.animation = '';
-  }
-  document.querySelector('.carousel-arrow.left')
-    .addEventListener('click', ()=>jump(-1));
-  document.querySelector('.carousel-arrow.right')
-    .addEventListener('click', ()=>jump(1));
-})();
-</script>
-<!-- removed duplicate nav toggle script -->
-<script>
-// Support page ticker: smooth, seamless, 3-at-a-time, pause on hover
-(function(){
-  const track = document.getElementById('sponsorTrack');
-  if (!track) return;
-  const viewport = track.parentElement;
-  const getGap = () => parseFloat(getComputedStyle(track).gap) || 24;
-  const speed = 60; // px/s
-  let paused = false;
+        <div class="footer-center">
+          <a href="../support/index.html" aria-label="Donate now"
+            ><img
+              class="donate-img"
+              src="../images/Donatewhite.png"
+              alt="Donate Now"
+          /></a>
+          <div class="footer-social" aria-label="Social links">
+            <a
+              href="https://www.instagram.com/socal_robotics_alliance"
+              target="_blank"
+              rel="noopener"
+              aria-label="Instagram"
+            >
+              <img src="../images/SCA_INSTwhite.png" alt="Instagram"
+            /></a>
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLScGGJLw2yV9QkPJk8zACn_MSqXgCfeg9FaOOrdy1TTCh5fFEg/viewform"
+              target="_blank"
+              rel="noopener"
+              aria-label="Email"
+            >
+              <img src="../images/SCA_EMAILwhite.png" alt="Email"
+            /></a>
+            <a
+              href="https://www.tiktok.com/@sca_vexu"
+              target="_blank"
+              rel="noopener"
+              aria-label="TikTok"
+            >
+              <img src="../images/SCA_TIKTOKwhite.png" alt="TikTok"
+            /></a>
+            <a
+              href="https://www.youtube.com/@SCA_ORG"
+              target="_blank"
+              rel="noopener"
+              aria-label="YouTube"
+            >
+              <img src="../images/SCA_YOUTUBEwhite.png" alt="YouTube"
+            /></a>
+          </div>
+        </div>
+      </div>
+    </footer>
 
-  function ensureFill(){
-    const needWidth = viewport.offsetWidth * 2;
-    while (track.scrollWidth < needWidth && track.children.length < 200) {
-      const clones = Array.from(track.children).map(n => n.cloneNode(true));
-      clones.forEach(c => track.appendChild(c));
-    }
-  }
-  ensureFill();
+    <!-- Hide-on-scroll Nav Script -->
+    <script>
+      (function () {
+        let lastY = window.scrollY;
+        const nav = document.querySelector(".top-bar");
+        window.addEventListener("scroll", () => {
+          const y = window.scrollY;
+          nav.classList.toggle("hidden", y > lastY && y > 100);
+          lastY = y;
+        });
+      })();
+    </script>
+    <script>
+      // clone your slides so the track is “logo1…logoN | logo1…logoN”
+      (function () {
+        const track = document.querySelector(".carousel-track");
+        // guard
+        if (!track) return;
+        // duplicate
+        track.innerHTML += track.innerHTML;
+        // manual buttons still work
+        const slides = Array.from(track.children);
+        let index = 0;
+        const gap = parseInt(getComputedStyle(track).gap) || 0;
+        function jump(dir) {
+          // temporarily disable animation
+          track.style.animation = "none";
+          // move index and compute offset
+          index = (index + dir + slides.length) % slides.length;
+          const step = slides[0].getBoundingClientRect().width + gap;
+          track.style.transform = `translateX(-${index * step}px)`;
+          // re-trigger CSS animation
+          void track.offsetWidth;
+          track.style.animation = "";
+        }
+        document
+          .querySelector(".carousel-arrow.left")
+          .addEventListener("click", () => jump(-1));
+        document
+          .querySelector(".carousel-arrow.right")
+          .addEventListener("click", () => jump(1));
+      })();
+    </script>
+    <!-- removed duplicate nav toggle script -->
+    <script>
+      // Support page ticker: smooth, seamless, 3-at-a-time, pause on hover
+      (function () {
+        const track = document.getElementById("sponsorTrack");
+        if (!track) return;
+        const viewport = track.parentElement;
+        const getGap = () => parseFloat(getComputedStyle(track).gap) || 24;
+        const speed = 60; // px/s
+        let paused = false;
 
-  window.addEventListener('resize', () => {
-    clearTimeout(window.__scaTickerTO);
-    window.__scaTickerTO = setTimeout(() => {
-      const originalCount = Math.max(1, Math.floor(track.children.length / 2));
-      while (track.children.length > originalCount) track.removeChild(track.lastElementChild);
-      x = 0; track.style.transform = 'translate3d(0,0,0)';
-      ensureFill();
-    }, 150);
-  });
+        function ensureFill() {
+          const needWidth = viewport.offsetWidth * 2;
+          while (track.scrollWidth < needWidth && track.children.length < 200) {
+            const clones = Array.from(track.children).map((n) =>
+              n.cloneNode(true),
+            );
+            clones.forEach((c) => track.appendChild(c));
+          }
+        }
+        ensureFill();
 
-  viewport.addEventListener('mouseenter', () => { paused = true; });
-  viewport.addEventListener('mouseleave', () => { paused = false; });
+        window.addEventListener("resize", () => {
+          clearTimeout(window.__scaTickerTO);
+          window.__scaTickerTO = setTimeout(() => {
+            const originalCount = Math.max(
+              1,
+              Math.floor(track.children.length / 2),
+            );
+            while (track.children.length > originalCount)
+              track.removeChild(track.lastElementChild);
+            x = 0;
+            track.style.transform = "translate3d(0,0,0)";
+            ensureFill();
+          }, 150);
+        });
 
-  let x = 0;
-  let last = performance.now();
-  function loop(now){
-    const dt = (now - last) / 1000; last = now;
-    if (!paused) x -= speed * dt;
+        viewport.addEventListener("mouseenter", () => {
+          paused = true;
+        });
+        viewport.addEventListener("mouseleave", () => {
+          paused = false;
+        });
 
-    const first = track.firstElementChild;
-    if (first) {
-      const step = first.getBoundingClientRect().width + getGap();
-      if (-x >= step) { track.appendChild(first); x += step; }
-    }
-    track.style.transform = `translate3d(${x}px,0,0)`;
-    requestAnimationFrame(loop);
-  }
-  requestAnimationFrame(loop);
-})();
-</script>
+        let x = 0;
+        let last = performance.now();
+        function loop(now) {
+          const dt = (now - last) / 1000;
+          last = now;
+          if (!paused) x -= speed * dt;
 
-<script>
-(function(){
-  const header   = document.querySelector('.sca-nav');
-  const btn      = header && header.querySelector('.nav-toggle');
-  const nav      = header && header.querySelector('#site-nav');
-  const backdrop = header && header.querySelector('.nav-backdrop');
-  if (!header || !btn || !nav || !backdrop) return;
+          const first = track.firstElementChild;
+          if (first) {
+            const step = first.getBoundingClientRect().width + getGap();
+            if (-x >= step) {
+              track.appendChild(first);
+              x += step;
+            }
+          }
+          track.style.transform = `translate3d(${x}px,0,0)`;
+          requestAnimationFrame(loop);
+        }
+        requestAnimationFrame(loop);
+      })();
+    </script>
 
-  function placeMenu(){
-    const rect = header.getBoundingClientRect();
-    document.documentElement.style.setProperty('--sca-nav-bottom', Math.max(0, rect.bottom) + 'px');
-  }
+    <script>
+      (function () {
+        const header = document.querySelector(".sca-nav");
+        const btn = header && header.querySelector(".nav-toggle");
+        const nav = header && header.querySelector("#site-nav");
+        const backdrop = header && header.querySelector(".nav-backdrop");
+        if (!header || !btn || !nav || !backdrop) return;
 
-  function openMenu(){
-    placeMenu();
-    nav.classList.add('open');
-    btn.setAttribute('aria-expanded','true');
-    backdrop.hidden = false;
-    document.body.classList.add('menu-open');
-  }
-  function closeMenu(){
-    nav.classList.remove('open');
-    btn.setAttribute('aria-expanded','false');
-    backdrop.hidden = true;
-    document.body.classList.remove('menu-open');
-  }
+        function placeMenu() {
+          const rect = header.getBoundingClientRect();
+          document.documentElement.style.setProperty(
+            "--sca-nav-bottom",
+            Math.max(0, rect.bottom) + "px",
+          );
+        }
 
-  btn.addEventListener('click', () => nav.classList.contains('open') ? closeMenu() : openMenu());
-  backdrop.addEventListener('click', closeMenu);
-  nav.addEventListener('click', e => { if (e.target.tagName === 'A') closeMenu(); });
+        function openMenu() {
+          placeMenu();
+          nav.classList.add("open");
+          btn.setAttribute("aria-expanded", "true");
+          backdrop.hidden = false;
+          document.body.classList.add("menu-open");
+        }
+        function closeMenu() {
+          nav.classList.remove("open");
+          btn.setAttribute("aria-expanded", "false");
+          backdrop.hidden = true;
+          document.body.classList.remove("menu-open");
+        }
 
-  // keep dropdown anchored under the sticky header on resize/scroll
-  window.addEventListener('resize', placeMenu, {passive:true});
-  window.addEventListener('scroll', placeMenu,  {passive:true});
-  placeMenu();
-})();
-</script>
+        btn.addEventListener("click", () =>
+          nav.classList.contains("open") ? closeMenu() : openMenu(),
+        );
+        backdrop.addEventListener("click", closeMenu);
+        nav.addEventListener("click", (e) => {
+          if (e.target.tagName === "A") closeMenu();
+        });
 
-</body>
+        // keep dropdown anchored under the sticky header on resize/scroll
+        window.addEventListener("resize", placeMenu, { passive: true });
+        window.addEventListener("scroll", placeMenu, { passive: true });
+        placeMenu();
+      })();
+    </script>
+  </body>
 </html>

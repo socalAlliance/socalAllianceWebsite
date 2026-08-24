@@ -18,3 +18,7 @@ Thumbs.db
 #Keys
 gha_deploy_key.pub
 gha_deploy_key
+
+.env
+package-lock.json
+package.json

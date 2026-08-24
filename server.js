@@ -55,7 +55,7 @@ app.use(
 
     // Files are immutable once written
     immutable: true,
-  })
+  }),
 );
 
 function safeFilename(name = "file") {
@@ -105,7 +105,11 @@ async function discordFetchJson(url) {
   try {
     data = raw ? JSON.parse(raw) : null;
   } catch {
-    return { ok: false, status: 502, data: { error: "Discord returned non-JSON", raw } };
+    return {
+      ok: false,
+      status: 502,
+      data: { error: "Discord returned non-JSON", raw },
+    };
   }
 
   return { ok: r.ok, status: r.status, data };
@@ -134,7 +138,7 @@ async function getMediaFromMessage(m) {
   };
 
   // 1) Attachments (uploaded files) -> MIRROR LOCALLY for permanence
-  for (const a of (m.attachments || [])) {
+  for (const a of m.attachments || []) {
     const originalUrl = a.url;
     const ct = (a.content_type || "").toLowerCase();
     const name = a.filename || "download";
@@ -151,13 +155,22 @@ async function getMediaFromMessage(m) {
       localUrl = originalUrl;
     }
 
-    if (ct.startsWith("image/") || /\.(png|jpe?g|gif|webp)(\?|$)/i.test(originalUrl)) {
-      const type = (ct === "image/gif" || /\.gif(\?|$)/i.test(originalUrl)) ? "gif" : "image";
+    if (
+      ct.startsWith("image/") ||
+      /\.(png|jpe?g|gif|webp)(\?|$)/i.test(originalUrl)
+    ) {
+      const type =
+        ct === "image/gif" || /\.gif(\?|$)/i.test(originalUrl)
+          ? "gif"
+          : "image";
       add(localUrl, type);
       continue;
     }
 
-    if (ct.startsWith("video/") || /\.(mp4|webm|mov)(\?|$)/i.test(originalUrl)) {
+    if (
+      ct.startsWith("video/") ||
+      /\.(mp4|webm|mov)(\?|$)/i.test(originalUrl)
+    ) {
       add(localUrl, "video");
       continue;
     }
@@ -167,7 +180,7 @@ async function getMediaFromMessage(m) {
   }
 
   // 2) Embeds (Tenor/Giphy, etc.) -> keep remote (not mirrored)
-  for (const e of (m.embeds || [])) {
+  for (const e of m.embeds || []) {
     if (e?.video?.url) {
       add(e.video.url, "video");
       continue; // prevents duplicate static image
@@ -235,12 +248,13 @@ app.get("/api/announcements", async (_req, res) => {
           (m) =>
             m?.type === 0 ||
             (m?.embeds?.length || 0) > 0 ||
-            (m?.attachments?.length || 0) > 0
+            (m?.attachments?.length || 0) > 0,
         )
         .map(async (m) => {
           const embed = m.embeds?.[0];
           const fallback =
-            (embed?.title ? `${embed.title}\n` : "") + (embed?.description || "");
+            (embed?.title ? `${embed.title}\n` : "") +
+            (embed?.description || "");
 
           const contentRaw =
             m.content && m.content.trim().length ? m.content : fallback || "";
@@ -251,7 +265,7 @@ app.get("/api/announcements", async (_req, res) => {
             timestamp: m.timestamp,
             media: await getMediaFromMessage(m),
           };
-        })
+        }),
     );
 
     const cleaned = mapped
