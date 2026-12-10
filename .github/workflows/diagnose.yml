@@ -1,0 +1,59 @@
+
+name: Diagnose Website Backend
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Diagnose remote server
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.SERVER_HOST }}
+          username: ${{ secrets.SERVER_USER }}
+          key: ${{ secrets.SERVER_SSH_KEY }}
+          port: 22
+          script: |
+            echo "===== SYSTEM STATUS ====="
+            uptime
+
+            echo "===== SOCAL SERVICE STATUS ====="
+            sudo -n systemctl status socal-site --no-pager || true
+
+            echo "===== SERVICE LOGS ====="
+            sudo -n journalctl -u socal-site -n 50 --no-pager || true
+
+            echo "===== NODE VERSION ====="
+            node --version
+
+            echo "===== NPM VERSION ====="
+            npm --version
+
+            echo "===== LISTENING PORTS ====="
+            ss -ltn | grep ':3000' || true
+
+            echo "===== LOCAL API TEST ====="
+            curl -sS --max-time 20 -o /dev/null \
+              -w "HTTP Status: %{http_code}\n" \
+              http://localhost:3000/api/announcements || true
+
+            echo "===== NGINX STATUS ====="
+            systemctl is-active nginx || true
+
+            echo "===== REPOSITORY STATUS ====="
+            cd /var/www/socalAllianceWebsite || exit 1
+            git status --short
+            git log -1 --oneline
+
+            echo "===== ENVIRONMENT FILE ====="
+            if [ -f .env ]; then
+              echo ".env exists"
+            else
+              echo ".env is missing"
+            fi
