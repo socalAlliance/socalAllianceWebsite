@@ -280,7 +280,19 @@ app.get("/api/announcements", async (_req, res) => {
 });
 
 // serve site files AFTER the API routes
-app.use(express.static(".", { extensions: ["html"] }));
+const SITE_DIR = path.join(process.cwd(), "out");
+
+app.use(express.static(SITE_DIR, { extensions: ["html"] }));
+
+app.use((_req, res) => {
+  const notFound = path.join(SITE_DIR, "404.html");
+
+  if (fs.existsSync(notFound)) {
+    return res.status(404).sendFile(notFound);
+  }
+
+  res.status(404).send("Not found. Build the frontend with npm run build.");
+});
 
 app.listen(PORT, () => {
   console.log(`✅ Site: http://localhost:${PORT}`);

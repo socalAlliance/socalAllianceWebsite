@@ -1,24 +1,13 @@
-# dependencies
 node_modules/
+.next/
+out/
 downloads/
-
-# env files
-.env
-
-# logs
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-
-# OS junk
+.env*
+!.env.example
+gha_deploy_key
+gha_deploy_key.pub
+*.tsbuildinfo
+next-env.d.ts
+*.log
 .DS_Store
 Thumbs.db
-
-#Keys
-gha_deploy_key.pub
-gha_deploy_key
-
-.env
-package-lock.json
-package.json
