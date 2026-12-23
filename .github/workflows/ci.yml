@@ -1,29 +1,54 @@
 name: Website checks
+
 on:
   pull_request:
   push:
     branches: [main]
+  workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
   checks:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
           cache: npm
+
       - run: npm ci
       - run: npm run check
       - run: npm run lint
       - run: npm run typecheck
       - run: npm run build
       - run: npm test
+
       - name: Upload production frontend
         uses: actions/upload-artifact@v4
         with:
           name: production-frontend
           path: out/
           if-no-files-found: error
-          retention-days: 7
+          retention-days: 14
+
+      - name: Verify backend files
+        run: |
+          test -s server.js
+          test -s scripts/calendar-links.mjs
+          node --check server.js
+          node --check scripts/calendar-links.mjs
+
+      - name: Upload production backend
+        uses: actions/upload-artifact@v4
+        with:
+          name: production-backend
+          path: |
+            server.js
+            scripts/calendar-links.mjs
+          if-no-files-found: error
+          retention-days: 14
