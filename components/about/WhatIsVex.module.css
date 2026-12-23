@@ -1,0 +1,16 @@
+.photo {
+  --deep: 0.26;
+}
+.photo img {
+  object-position: 0 50%;
+}
+@media (min-width: 821px) {
+  .photo {
+    min-height: clamp(35rem, 44vw, 44rem);
+  }
+}
+@media (max-width: 820px) {
+  .photo img {
+    object-position: 17% 50%;
+  }
+}

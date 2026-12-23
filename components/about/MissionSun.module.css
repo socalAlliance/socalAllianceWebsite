@@ -1,0 +1,55 @@
+/* The parent sets --sun, the diameter. */
+.sun {
+  width: var(--sun);
+  height: var(--sun);
+  clip-path: inset(0 -2px);
+}
+.sun > div {
+  position: relative;
+  height: 100%;
+  border-radius: 50%;
+  background: var(--sunset);
+}
+:global([data-motion]) .sun:not([data-seen]) > div {
+  visibility: hidden;
+}
+:global([data-motion]) .sun[data-seen] > div {
+  animation: up 1.5s var(--settle) backwards;
+}
+@keyframes up {
+  from {
+    transform: translateY(75%);
+  }
+}
+
+.sun span {
+  --start: 0.37;
+  --way: 0.65;
+  --at: calc((var(--cut) + 0.5) / 6);
+  position: absolute;
+  inset: 0 -1px auto;
+  height: calc(var(--sun) * 0.078);
+  background: var(--ground);
+  transform-origin: 50% 0;
+  transform: translateY(
+      calc(var(--sun) * (var(--start) + var(--way) * var(--at)))
+    )
+    scaleY(var(--at));
+  animation: sink 27s linear calc(var(--at) * -27s) infinite;
+}
+
+@keyframes sink {
+  from {
+    transform: translateY(calc(var(--sun) * var(--start))) scaleY(0);
+  }
+  to {
+    transform: translateY(calc(var(--sun) * (var(--start) + var(--way))))
+      scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sun span {
+    animation: none;
+  }
+}

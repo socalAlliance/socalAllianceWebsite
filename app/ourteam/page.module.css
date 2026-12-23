@@ -1,0 +1,242 @@
+.page > * + * {
+  margin-top: var(--section);
+}
+
+/* Opening: the yellow bleachers in the photo carry on above it as flat rows in the sunset colors. */
+.opening {
+  padding-inline: var(--edge);
+}
+.top {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: clamp(1.5rem, 5vw, 5rem);
+  align-items: end;
+}
+.top h1 {
+  padding-block: clamp(2rem, 4vw, 3.5rem) clamp(1rem, 2vw, 1.75rem);
+  margin: 0;
+}
+.stands {
+  --step: clamp(5px, 0.62vw, 10px);
+  display: grid;
+  justify-items: end;
+  row-gap: clamp(3px, 0.4vw, 6px);
+  padding-bottom: clamp(3px, 0.4vw, 6px);
+}
+.stands i {
+  transform-origin: 100% 50%;
+}
+.stands i:nth-child(1) {
+  width: 20%;
+  height: calc(1.1 * var(--step));
+  background: var(--pink);
+}
+.stands i:nth-child(2) {
+  width: 40%;
+  height: calc(1.45 * var(--step));
+  background: color-mix(in oklab, var(--pink), var(--orange));
+}
+.stands i:nth-child(3) {
+  width: 60%;
+  height: calc(1.85 * var(--step));
+  background: var(--orange);
+}
+.stands i:nth-child(4) {
+  width: 80%;
+  height: calc(2.3 * var(--step));
+  background: color-mix(in oklab, var(--orange), var(--yellow));
+}
+.stands i:nth-child(5) {
+  width: 100%;
+  height: calc(2.8 * var(--step));
+  background: var(--yellow);
+}
+:global([data-motion]) .stands:not([data-seen]) i {
+  transform: scaleX(0);
+}
+:global([data-motion]) .stands[data-seen] i {
+  animation: build 1s var(--settle) backwards;
+}
+.stands i:nth-child(4) {
+  animation-delay: 90ms !important;
+}
+.stands i:nth-child(3) {
+  animation-delay: 180ms !important;
+}
+.stands i:nth-child(2) {
+  animation-delay: 270ms !important;
+}
+.stands i:nth-child(1) {
+  animation-delay: 360ms !important;
+}
+@keyframes build {
+  from {
+    transform: scaleX(0);
+  }
+}
+.gym {
+  --deep: 0.15;
+  aspect-ratio: 1466 / 834;
+}
+.gym img {
+  object-position: 41% 45%;
+}
+
+/* Who we are */
+.story {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 1.25rem var(--gap);
+}
+
+/* What we provide: everyone, the letters and the robots stay clear of the panel, which rises over the red carpet. */
+.provide {
+  --panel: min(100%, max(86vw, 54rem));
+}
+.championship {
+  --deep: 0.1;
+}
+.championship img {
+  object-position: 50% 100%;
+}
+.provide h2 + p {
+  margin-top: 0.75rem;
+}
+@media (min-width: 821px) {
+  .championship {
+    height: 49vw;
+  }
+  .provide > :global(.panel) {
+    grid-area: 2 / 1;
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+    gap: 1rem clamp(2rem, 5vw, 5rem);
+    margin-top: 0;
+  }
+}
+.list div {
+  position: relative;
+  padding-block: 1.125rem;
+  border-bottom: 1px solid var(--line);
+}
+.list div:first-child {
+  padding-top: 0;
+}
+.list div::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 1px;
+  background: var(--swipe);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.5s var(--sweep);
+}
+.list dt {
+  font-family: var(--display);
+  font-stretch: 78%;
+  font-weight: 610;
+  font-size: var(--t3);
+  line-height: 1.2;
+  transition: color 0.3s ease;
+}
+.list dd {
+  margin-top: 0.375rem;
+}
+@media (hover: hover) {
+  .list div:hover::after {
+    transform: none;
+    transform-origin: left;
+  }
+  .list div:hover dt {
+    color: var(--yellow);
+  }
+}
+
+.close {
+  text-align: center;
+}
+.belief {
+  max-width: 24em;
+  margin-inline: auto;
+  font-family: var(--display);
+  font-stretch: 78%;
+  font-weight: 610;
+  font-size: var(--t2);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+.close :global(.actions) {
+  justify-content: center;
+}
+
+@media (max-width: 820px) {
+  .story {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .championship {
+    height: max(78vw, 21.5rem);
+  }
+  .list {
+    margin-top: 1.25rem;
+  }
+}
+@media (max-width: 640px) {
+  .opening {
+    padding-inline: 0;
+  }
+  .top {
+    padding-left: var(--side);
+  }
+  .gym {
+    aspect-ratio: 1466 / 834;
+  }
+  .gym img {
+    object-position: 45% 50%;
+  }
+}
+
+/* Both group photos follow the available width and their native proportions. */
+.opening .gym,
+.provide .championship {
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+}
+.opening .gym img,
+.provide .championship img {
+  position: static;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  animation: none !important;
+  transform: none !important;
+}
+.provide > :global(.panel) {
+  margin-top: 0;
+}
+
+.opening {
+  padding-inline: 0;
+  max-width: none;
+  margin-inline: 0;
+}
+
+.opening .top {
+  padding-left: var(--side);
+  padding-right: 0;
+}
+
+.opening .gym {
+  width: 100%;
+}
+
+@media (min-width: 821px) {
+  .provide > :global(.panel) {
+    width: 100%;
+    max-width: 90rem;
+    margin-inline: auto;
+    padding-inline: var(--side);
+    justify-self: center;
+  }
+}

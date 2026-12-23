@@ -1,0 +1,67 @@
+.posts {
+  position: relative;
+  margin-top: 1rem;
+  max-height: min(520px, 70svh);
+  overflow-y: auto;
+  overflow-x: hidden;
+  overflow-wrap: anywhere;
+  scrollbar-gutter: stable;
+  scrollbar-color: var(--orange) var(--raised-2);
+  padding-right: 1rem;
+}
+.post {
+  padding-block: 1.2rem;
+}
+.post + .post {
+  border-top: 1px solid var(--line);
+}
+.post time {
+  display: block;
+  color: var(--orange);
+  font-weight: 600;
+  font-size: var(--t5);
+  margin-bottom: 0.75rem;
+}
+.body p {
+  white-space: pre-line;
+  max-width: none;
+}
+.body p a {
+  text-decoration-color: var(--orange);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.25em;
+}
+.media {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.media:empty {
+  display: none;
+}
+.media img,
+.media video {
+  max-height: 13rem;
+  width: auto;
+  max-width: min(100%, 26rem);
+  border-radius: var(--radius);
+}
+.media iframe {
+  width: min(100%, 34rem);
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: var(--radius);
+}
+.status {
+  margin-top: 1rem;
+  color: var(--quiet);
+  font-size: var(--t5);
+}
+.status:empty {
+  margin: 0;
+}
+
+.actions {
+  gap: 0.75rem;
+}

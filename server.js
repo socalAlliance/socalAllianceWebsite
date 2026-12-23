@@ -1,3 +1,4 @@
+import { fetchLinks } from "./scripts/calendar-links.mjs";
 // server.js (patched: mirrors Discord *attachments* locally under /downloads)
 // - Images/GIFs/videos/files uploaded to Discord become stable local URLs.
 // - Embed media (Tenor/Giphy previews, etc.) remains remote.
@@ -196,6 +197,19 @@ async function getMediaFromMessage(m) {
   return out;
 }
 
+let calendarRequest;
+let refreshAt = 0;
+app.get("/api/calendar-links", async (_req, res) => {
+  if (!calendarRequest || Date.now() >= refreshAt) {
+    refreshAt = Date.now() + 300000;
+    calendarRequest = fetchLinks();
+  }
+  try {
+    res.json(await calendarRequest);
+  } catch {
+    res.status(503).json({ error: "Calendar links unavailable" });
+  }
+});
 // ---- routes ----
 
 // Debug: confirm you’re hitting the right channel
@@ -225,11 +239,19 @@ app.get("/api/channel", async (_req, res) => {
 });
 
 // Main: latest announcements from Discord
-app.get("/api/announcements", async (_req, res) => {
+app.get("/api/announcements", async (req, res) => {
   try {
     if (!requireEnv(res)) return;
 
-    const url = `https://discord.com/api/v10/channels/${DISCORD_CHANNEL_ID}/messages?limit=20`;
+    const { before } = req.query;
+    if (
+      before !== undefined &&
+      (typeof before !== "string" || !/^\d{1,20}$/.test(before))
+    )
+      return res.status(400).json({ error: "Invalid cursor" });
+    const url =
+      `https://discord.com/api/v10/channels/${DISCORD_CHANNEL_ID}/messages?limit=20` +
+      (before ? "&before=" + before : "");
     const result = await discordFetchJson(url);
 
     if (!result.ok) {
@@ -268,9 +290,19 @@ app.get("/api/announcements", async (_req, res) => {
         }),
     );
 
-    const cleaned = mapped
-      .filter((m) => (m.content?.length || 0) > 0 || (m.media?.length || 0) > 0)
-      .slice(0, 8);
+    const cleaned = mapped.filter(
+      (m) => (m.content?.length || 0) > 0 || (m.media?.length || 0) > 0,
+    );
+    // Advance by the last raw message even if this entire page was filtered out.
+    const next = messages.at(-1)?.id;
+    if (
+      messages.length === 20 &&
+      /^\d{1,20}$/.test(next) &&
+      (!before || BigInt(next) < BigInt(before))
+    ) {
+      res.setHeader("Access-Control-Expose-Headers", "X-Next-Before");
+      res.setHeader("X-Next-Before", next);
+    }
 
     res.setHeader("Cache-Control", "no-store");
     res.json(cleaned);

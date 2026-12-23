@@ -1,0 +1,48 @@
+/* California's border runs away to the lower right, so the words sit in the space it leaves and the photos below it. */
+.community {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-rows: auto 1fr;
+  column-gap: var(--gap);
+}
+.map {
+  grid-area: 1 / 1 / 3 / 7;
+}
+.words {
+  grid-area: 1 / 8 / 2 / 13;
+  position: relative;
+}
+.words p {
+  margin-top: 1rem;
+}
+.gallery {
+  grid-area: 2 / 8 / 3 / 13;
+  align-self: end;
+  padding-top: 2.5rem;
+}
+.whole {
+  white-space: nowrap;
+}
+
+@media (max-width: 1040px) {
+  .community {
+    grid-template-rows: none;
+    row-gap: 2.5rem;
+  }
+  .words {
+    grid-area: auto / 1 / auto / -1;
+  }
+  .map {
+    grid-area: auto / 1 / auto / 8;
+  }
+  .gallery {
+    grid-area: auto / 8 / auto / 13;
+    padding-top: 0;
+  }
+}
+@media (max-width: 680px) {
+  .map,
+  .gallery {
+    grid-column: 1 / -1;
+  }
+}

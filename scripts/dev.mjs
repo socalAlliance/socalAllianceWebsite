@@ -13,7 +13,7 @@ const frontend = spawn(
     "-p",
     "3000",
     "-H",
-    "127.0.0.1",
+    "localhost",
   ],
   {
     stdio: "inherit",

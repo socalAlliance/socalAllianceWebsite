@@ -1,0 +1,93 @@
+{
+  "bracket": {
+    "width": 1276,
+    "height": 952,
+    "widths": [480, 800, 1200, 1276]
+  },
+  "bridge": {
+    "width": 1440,
+    "height": 675,
+    "widths": [480, 800, 1200, 1440]
+  },
+  "flag": {
+    "width": 1439,
+    "height": 566,
+    "widths": [480, 800, 1200, 1439]
+  },
+  "logo": {
+    "width": 512,
+    "height": 500
+  },
+  "mcbride": {
+    "width": 400,
+    "height": 344
+  },
+  "polymaker": {
+    "width": 600,
+    "height": 381
+  },
+  "robot-3324b": {
+    "width": 480,
+    "height": 360,
+    "widths": [480]
+  },
+  "robot-close": {
+    "width": 1440,
+    "height": 690,
+    "widths": [480, 800, 1200, 1440]
+  },
+  "robot-lift": {
+    "width": 480,
+    "height": 360,
+    "widths": [480]
+  },
+  "robot-rings": {
+    "width": 480,
+    "height": 360,
+    "widths": [480]
+  },
+  "scrimmage": {
+    "width": 721,
+    "height": 371,
+    "widths": [480, 721]
+  },
+  "spartan-design": {
+    "width": 400,
+    "height": 479
+  },
+  "spectators": {
+    "width": 721,
+    "height": 516,
+    "widths": [480, 721]
+  },
+  "state-championship": {
+    "width": 2560,
+    "height": 1920,
+    "widths": [480, 800, 1200, 1800, 2560]
+  },
+  "teaching": {
+    "width": 719,
+    "height": 516,
+    "widths": [480, 719]
+  },
+  "team-gym": {
+    "width": 1466,
+    "height": 834,
+    "widths": [480, 800, 1200, 1466]
+  },
+  "video-override": {
+    "width": 1280,
+    "height": 720,
+    "widths": [480, 800, 1200, 1280]
+  },
+  "video-worlds": {
+    "width": 1280,
+    "height": 720,
+    "widths": [480, 800, 1200, 1280]
+  },
+  "worlds-team": {
+    "width": 1725,
+    "height": 690,
+    "widths": [480, 800, 1200, 1725]
+  }
+}

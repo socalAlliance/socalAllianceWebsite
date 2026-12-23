@@ -1,0 +1,36 @@
+/* The photos are 480px wide, so they are never shown larger than that. */
+.gallery {
+  width: 100%;
+  max-width: 30rem;
+}
+.track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+  border-radius: var(--radius);
+}
+.track::-webkit-scrollbar {
+  display: none;
+}
+.track img {
+  flex: none;
+  width: 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.875rem;
+}
+.controls p {
+  margin-right: auto;
+  font-size: var(--t5);
+  color: var(--quiet);
+  font-variant-numeric: tabular-nums;
+}

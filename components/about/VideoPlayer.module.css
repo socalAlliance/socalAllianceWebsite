@@ -1,0 +1,41 @@
+.player {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: clip;
+  background: #000;
+  border-radius: var(--radius);
+}
+.player button,
+.player iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.player img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.9s var(--settle);
+}
+.play {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding-inline: 1.125rem 1.375rem;
+  border-radius: 0 var(--radius) 0 0;
+}
+.player button:hover .play {
+  background: #ffdc55;
+}
+.player button:active .play {
+  background: #e6b80f;
+}
+@media (hover: hover) {
+  .player button:hover img {
+    transform: scale(1.04);
+  }
+}
+.player button:focus-visible {
+  outline-offset: -3px;
+}

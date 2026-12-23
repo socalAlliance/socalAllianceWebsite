@@ -1,0 +1,35 @@
+/* Logo bands follow the sunset from top to bottom. */
+.gold,
+.amber,
+.red,
+.pink {
+  --sun-yellow: #ffbf18;
+  --sun-orange: #ff7900;
+  --sun-red: #ff3930;
+  --sun-pink: #fa116a;
+}
+.gold {
+  --tier: var(--sun-yellow);
+  --earlier: linear-gradient(
+    var(--sun-orange) 0 24%,
+    transparent 0 38%,
+    var(--sun-red) 0 62%,
+    transparent 0 76%,
+    var(--sun-pink) 0
+  );
+}
+.amber {
+  --tier: var(--sun-orange);
+  --earlier: linear-gradient(
+    var(--sun-red) 0 38%,
+    transparent 0 62%,
+    var(--sun-pink) 0
+  );
+}
+.red {
+  --tier: var(--sun-red);
+  --earlier: linear-gradient(var(--sun-pink) 0 0);
+}
+.pink {
+  --tier: var(--sun-pink);
+}

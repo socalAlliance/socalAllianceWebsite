@@ -1,0 +1,365 @@
+@layer reset, base, shared;
+
+@layer reset {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+  * {
+    margin: 0;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  img,
+  svg,
+  video,
+  iframe {
+    display: block;
+    max-width: 100%;
+  }
+  img,
+  video {
+    height: auto;
+  }
+  button,
+  input,
+  select {
+    font: inherit;
+    color: inherit;
+  }
+  button {
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+  }
+  ul[role="list"],
+  ol[role="list"] {
+    list-style: none;
+    padding: 0;
+  }
+  a {
+    color: inherit;
+  }
+}
+
+@layer base {
+  :root {
+    /* the three brand colors, unchanged from the original site */
+    --yellow: #f9cb22;
+    --orange: #ef7616;
+    --pink: #f0115f;
+    --sunset: linear-gradient(
+      180deg,
+      var(--yellow),
+      var(--orange) 50%,
+      var(--pink)
+    );
+    --swipe: linear-gradient(
+      90deg,
+      var(--pink),
+      var(--orange) 50%,
+      var(--yellow)
+    );
+
+    /* black with a little warmth from the sunset */
+    --ground: #0c090a;
+    --raised: #171113;
+    --raised-2: #231a1d;
+    --line: rgb(255 238 230 / 0.16);
+    --text: #f5f2f0;
+    --quiet: #bdb3b0;
+
+    /* The five text sizes. Only the mission and the footer have larger ones of their own. */
+    --t1: clamp(2.125rem, 1.45rem + 2.9vw, 4rem); /* page titles and figures */
+    --t2: clamp(1.625rem, 1.4rem + 0.95vw, 2.25rem); /* section titles */
+    --t3: clamp(
+      1.1875rem,
+      1.1rem + 0.35vw,
+      1.375rem
+    ); /* small titles and opening paragraphs */
+    --t4: 1.0625rem; /* text */
+    --t5: 0.9375rem; /* buttons, labels and notes */
+
+    --wide: 100%;
+    --side: clamp(
+      20px,
+      5vw,
+      80px
+    ); /* page margin; px, so enlarged text keeps its room */
+    --edge: var(--side); /* the same, measured from the edge of the window */
+    --gap: clamp(20px, 2.4vw, 40px); /* between columns */
+    --section: clamp(6rem, 12vw, 11rem); /* between sections */
+    --radius: 4px;
+    --header: 4.5rem;
+
+    --display: var(--font-anybody), "Arial Narrow", system-ui, sans-serif;
+    --body: var(--font-instrument), system-ui, sans-serif;
+
+    --sweep: cubic-bezier(0.6, 0, 0.15, 1); /* anything that is swept across */
+    --settle: cubic-bezier(0.2, 0.7, 0.2, 1); /* anything that comes to rest */
+  }
+
+  html {
+    background: var(--ground);
+    color: var(--text);
+    color-scheme: dark;
+    scroll-padding-top: calc(var(--header) + 1.5rem);
+  }
+  @media (min-width: 90em) {
+    html {
+      font-size: clamp(100%, calc(50% + 0.56vw), 137.5%);
+    }
+  }
+  body {
+    font-family: var(--body);
+    font-size: var(--t4);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+    overflow-wrap: break-word;
+  }
+  main:focus {
+    outline: none;
+  } /* takes the focus after a page change, not a control itself */
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--display);
+    font-stretch: 78%;
+    font-weight: 610;
+    letter-spacing: -0.005em;
+    word-spacing: 0.025em;
+    line-height: 1.08;
+    text-wrap: balance;
+  }
+  h1 {
+    font-size: var(--t1);
+  }
+  h2 {
+    font-size: var(--t2);
+  }
+  h3 {
+    font-size: var(--t3);
+    line-height: 1.2;
+  }
+  p,
+  dd {
+    text-wrap: pretty;
+    max-width: clamp(34rem, 38vw, 42rem);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--yellow);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  ::selection {
+    background: var(--orange);
+    color: #000;
+  }
+}
+
+@layer shared {
+  .wrap {
+    padding-inline: var(--side);
+    max-width: var(--wide);
+    margin-inline: auto;
+  }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 3.25rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--radius);
+    background: var(--yellow);
+    color: #0c090a;
+    font-weight: 620;
+    line-height: 1.25;
+    text-align: center;
+    text-decoration: none;
+    transition:
+      background-color 0.18s ease,
+      box-shadow 0.18s ease;
+  }
+  .button:hover {
+    background: #ffdc55;
+  }
+  .button:active {
+    background: #e6b80f;
+  }
+  .button.small {
+    min-height: 2.75rem;
+    padding: 0.5rem 1.125rem;
+  }
+  .button.plain {
+    background: transparent;
+    color: var(--text);
+    box-shadow: inset 0 0 0 1.5px rgb(255 238 230 / 0.45);
+  }
+  .button.plain:hover {
+    box-shadow: inset 0 0 0 1.5px var(--text);
+    background: rgb(255 238 230 / 0.07);
+  }
+  .button.soft {
+    min-height: 2.75rem;
+    padding: 0.5rem 1rem;
+    background: var(--raised-2);
+    color: var(--text);
+    font-weight: 560;
+  }
+  .button.soft:hover {
+    background: #33272b;
+  }
+  .button.soft[aria-disabled="true"] {
+    background: none;
+    color: var(--quiet);
+    box-shadow: inset 0 0 0 1.5px var(--line);
+    cursor: default;
+  }
+  .button svg {
+    flex: none;
+    width: 1.125rem;
+    height: 1.125rem;
+  }
+
+  .link {
+    padding-block: 0.55rem;
+    color: var(--text);
+    font-weight: 560;
+    text-decoration: underline;
+    text-decoration-color: var(--orange);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.28em;
+    transition: text-decoration-color 0.18s ease;
+  }
+  .link:hover {
+    text-decoration-color: var(--yellow);
+  }
+
+  .lead {
+    font-size: var(--t3);
+    line-height: 1.45;
+  }
+  .small {
+    font-size: var(--t5);
+    line-height: 1.5;
+  }
+  .quiet {
+    color: var(--quiet);
+  }
+  .stack > * + * {
+    margin-top: 1.15em;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1.75rem;
+    margin-top: 1.75rem;
+  }
+
+  /* A photo that fills the shape it is given. */
+  .frame {
+    min-width: 0;
+    overflow: clip;
+    border-radius: var(--radius);
+  }
+  .frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .frame.full {
+    border-radius: 0;
+  }
+
+  /* A photo and its text in one. The text stands on a panel in the color of the ground, cut into a lower corner of the photo. */
+  .overlap {
+    --pad: clamp(1.75rem, 3.5vw, 3.5rem);
+    --panel: min(60vw, calc(var(--edge) + 34rem + var(--pad)));
+    grid-template-columns: minmax(0, 1fr);
+    display: grid;
+    isolation: isolate;
+  }
+  .overlap > .frame {
+    grid-area: 1 / 1;
+  }
+  .panel {
+    grid-area: 1 / 1;
+    z-index: 1;
+    align-self: end;
+    width: var(--panel);
+    margin-top: clamp(8rem, 13vw, 14rem);
+    padding: var(--pad) var(--pad) 0 var(--edge);
+    background: var(--ground);
+  }
+  .panel.end {
+    justify-self: end;
+    padding: var(--pad) var(--edge) 0 var(--pad);
+  }
+  .panel > h2 + * {
+    margin-top: 1rem;
+  }
+  @media (max-width: 820px) {
+    .overlap {
+      display: block;
+    }
+    .overlap > .frame {
+      width: auto;
+      height: 68vw;
+      min-height: 0;
+    }
+    .panel,
+    .panel.end {
+      position: relative;
+      justify-self: auto;
+      width: auto;
+      margin-top: -3.5rem;
+      padding: 1.5rem var(--side) 0;
+      background: none;
+    }
+    .panel::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      inset: 0 25% auto 0;
+      height: 3.5rem;
+      background: var(--ground);
+    }
+  }
+
+  .hidden-text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .skip {
+    position: fixed;
+    z-index: 100;
+    top: 0.75rem;
+    left: 12px;
+    max-width: calc(100% - 24px);
+    transform: translateY(-200%);
+  }
+  .skip:focus {
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .button {
+    border: 2px solid;
+  }
+}

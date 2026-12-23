@@ -1,0 +1,364 @@
+.explorer {
+  container-type: inline-size;
+  position: relative;
+}
+.intro p {
+  color: var(--quiet);
+}
+
+/* The light stays put while the gear turns: a still sunset disc, and over it a ground-colored plate with a gear-shaped hole. */
+.gear {
+  position: relative;
+  width: calc(var(--r) * 2);
+  height: calc(var(--r) * 2);
+  margin-inline: auto;
+  padding: 0.5px;
+  border-radius: 50%;
+  background: var(--sunset) content-box;
+}
+.gear svg {
+  position: absolute;
+  inset: -1%;
+  width: 102%;
+  max-width: none;
+  fill: var(--ground);
+}
+.gear::before {
+  content: "";
+  position: absolute;
+  inset: 29%;
+  border-radius: 50%;
+  background: var(--ground);
+}
+
+.name {
+  padding-block: 0.24em;
+  font-family: var(--display);
+  font-stretch: 78%;
+  font-weight: 610;
+  line-height: 1;
+  white-space: nowrap;
+  text-align: left;
+}
+.word {
+  text-decoration: underline 2px var(--orange);
+  text-underline-offset: 0.2em;
+}
+.word {
+  transition: text-decoration-color 0.3s ease;
+}
+.name:hover .word {
+  text-decoration-color: var(--yellow);
+}
+.name.front {
+  padding-block: 0.12em;
+  color: var(--yellow);
+  cursor: default;
+}
+.name.front .word {
+  text-decoration-color: #0000;
+}
+.forThe {
+  font-family: var(--body);
+  font-stretch: 100%;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--quiet);
+}
+
+.gives {
+  visibility: hidden;
+  opacity: 0;
+}
+.shown {
+  visibility: visible;
+  opacity: 1;
+}
+.gives p {
+  line-height: 1.5;
+}
+
+/* The gear turns one tooth into place as it comes into view. */
+:global([data-motion]) .explorer:not([data-seen]) .gear svg {
+  transform: rotate(-60deg);
+}
+.explorer .gear svg {
+  transition:
+    transform 1.3s var(--settle),
+    rotate 0.8s cubic-bezier(0.3, 0.75, 0.2, 1);
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* From the first choice on, the gear turns and the texts change over. */
+.moves {
+  --turn: 0.8s cubic-bezier(0.3, 0.75, 0.2, 1);
+}
+.moves .gives {
+  transition:
+    opacity 0.15s,
+    visibility 0s 0.15s;
+}
+.moves .shown {
+  transition:
+    opacity 0.35s 0.25s,
+    visibility 0s;
+}
+
+/* Wide: a triangle. The selected name stands on the gear's top tooth, the two it helps at the side teeth. */
+@media (min-width: 1181px) {
+  .explorer > * {
+    --r: 17cqw; /* gear radius */
+    --big: var(--t2); /* selected name */
+    --small: 0.62; /* the other names, as a share of --big */
+    --middle: calc(
+      var(--big) + 1rem + var(--r)
+    ); /* from the top down to the gear's center */
+    --reach: calc(
+      var(--r) + 2rem
+    ); /* from the gear's center out to the side names */
+    --beside: calc(
+      var(--r) * 0.93 + 2rem
+    ); /* the same, measured sideways to the text */
+  }
+
+  .intro {
+    position: absolute;
+    inset: 0 0 auto;
+  }
+  .intro p {
+    margin-top: 0.75rem;
+  }
+  .gear {
+    margin-top: calc(var(--middle) - var(--r));
+  }
+
+  .names {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .name {
+    --size: var(--small);
+    --out: var(--reach);
+    --shift: calc(var(--beside) - var(--reach) * 0.866);
+    --own: 0%;
+    position: absolute;
+    left: 50%;
+    top: var(--middle);
+    font-size: var(--big);
+    transform-origin: 0 0;
+    transform: rotate(var(--angle)) translateY(calc(-1 * var(--out)))
+      rotate(calc(-1 * var(--angle))) translateX(var(--shift))
+      scale(var(--size)) translate(var(--own), -50%);
+    pointer-events: auto;
+  }
+  .word {
+    text-decoration-thickness: calc(2px / var(--small));
+  }
+  .name:focus-visible {
+    outline-width: calc(3px / var(--size));
+    outline-offset: calc(2px / var(--size));
+  }
+  .front {
+    --size: 1;
+    --shift: 0px;
+    --own: -50%;
+    --out: calc(var(--r) + var(--big) * 0.5 + 1rem);
+  }
+  .left,
+  .underLeft {
+    --shift: calc(var(--reach) * 0.866 - 50cqw);
+  }
+  .underLeft,
+  .underRight {
+    opacity: 0;
+    visibility: hidden;
+  }
+  .moves .name {
+    transition:
+      transform var(--turn),
+      color 0.3s,
+      opacity 0.25s,
+      visibility 0s;
+  }
+  .moves .underLeft,
+  .moves .underRight {
+    transition:
+      transform var(--turn),
+      opacity 0.25s,
+      visibility 0s 0.25s;
+  }
+
+  .forThe {
+    position: absolute;
+    left: 0;
+    bottom: 100%;
+    margin-bottom: -0.2em;
+    font-size: calc(var(--t5) / var(--small));
+  }
+  .front .forThe {
+    opacity: 0;
+  }
+
+  .gives {
+    position: absolute;
+    inset: calc(var(--middle) - var(--reach) * 0.5 + var(--big) * 0.5) 0 auto;
+  }
+  .gives p {
+    position: absolute;
+    top: 0;
+    width: calc(50cqw - var(--beside));
+    padding-right: 2rem;
+  }
+  .toLeft {
+    left: 0;
+  }
+  .toRight {
+    right: 0;
+  }
+
+  .controls {
+    position: absolute;
+    left: 50%;
+    top: var(--middle);
+    width: calc(var(--r) * 0.84);
+    height: calc(var(--r) * 0.84);
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Narrow: the same order from top to bottom. Names, texts and gear share one grid, so each name sits on its own text. */
+@media (max-width: 1180px) {
+  .explorer {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--gap);
+    grid-template-rows: [intro] auto [front] auto [gear] auto [controls] auto [name-a] auto [text-a] auto [name-b] auto [text-b] auto [end];
+  }
+  .explorer > * {
+    --r: min(36cqw, 11rem);
+    grid-column: 1 / -1;
+  }
+  .intro {
+    grid-row: intro;
+  }
+  .intro p {
+    margin-top: 1rem;
+  }
+  .gear {
+    grid-row: gear;
+  }
+  .controls {
+    grid-row: controls;
+    position: relative;
+    margin: 1.25rem auto 0;
+  }
+  .names,
+  .gives {
+    grid-row: 1 / -1;
+    display: grid;
+    grid-template: subgrid / subgrid;
+    pointer-events: none;
+  }
+
+  .name {
+    justify-self: start;
+    align-self: end;
+    margin-top: 2rem;
+    padding-block: 0.3em;
+    font-size: min(var(--t3), 12cqw);
+    pointer-events: auto;
+  }
+  .front {
+    grid-row: front;
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin-block: 1.5rem 0.75rem;
+    font-size: min(15cqw, var(--t2));
+  }
+  .underLeft,
+  .underRight,
+  .front .forThe {
+    display: none;
+  }
+  .forThe {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-size: var(--t5);
+  }
+
+  .gives p {
+    pointer-events: auto;
+  }
+  .left,
+  .toLeft {
+    grid-column: 1;
+  }
+  .right,
+  .toRight {
+    grid-column: 2;
+  }
+  .left,
+  .right {
+    grid-row: name-a;
+  }
+  .toLeft,
+  .toRight {
+    grid-row: text-a;
+  }
+
+  /* The names change places without crossing the gear: each fades in where it lands. */
+  .moves .front {
+    animation: arrive-front 0.35s;
+  }
+  .moves .left {
+    animation: arrive-left 0.35s;
+  }
+  .moves .right {
+    animation: arrive-right 0.35s;
+  }
+}
+
+@media (max-width: 640px) {
+  .left,
+  .right,
+  .toLeft,
+  .toRight {
+    grid-column: 1 / -1;
+  }
+  .right {
+    grid-row: name-b;
+  }
+  .toRight {
+    grid-row: text-b;
+  }
+}
+
+@keyframes arrive-front {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes arrive-left {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes arrive-right {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moves * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
