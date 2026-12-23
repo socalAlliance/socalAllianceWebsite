@@ -27,9 +27,15 @@ test("all five pages export with shared navigation, footer, content, and a style
   for (const [route, ...terms] of routeExpectations) {
     const markup = await readFile(path.join(out, route, "index.html"), "utf8");
     for (const text of terms)
-      assert.ok(markup.includes(text), `${route}: ${text}`);
-    assert.ok(markup.includes('class="top-bar sca-nav"'));
-    assert.ok(markup.includes('class="site-footer"'));
+      assert.ok(
+        markup
+          .replace(/<[^>]*>/g, "")
+          .toUpperCase()
+          .includes(text),
+        `${route}: ${text}`,
+      );
+    assert.ok(markup.includes("<nav"));
+    assert.ok(markup.includes("<footer"));
     assert.ok(markup.includes('rel="stylesheet"'));
     assert.ok(markup.includes('href="/projects/"'));
     const urls = [...markup.matchAll(/(?:src|href)="(\/images\/[^"]+)"/g)].map(
@@ -43,8 +49,8 @@ test("project updates and actual newsletter URL are included", async () => {
   const markup = await readFile(path.join(out, "projects/index.html"), "utf8");
   assert.ok(markup.includes("https://14578ca5.sibforms.com/serve/"));
   assert.ok(!markup.includes("NEWSLETTER_URL"));
-  assert.ok(markup.includes("/images/competing-teams.png"));
-  assert.ok(markup.includes("/images/youtube-channel.png"));
+  assert.ok(markup.includes("/images/bracket-1276.webp"));
+  assert.ok(markup.includes("/images/robot-rings-480.webp"));
 });
 
 let child;
@@ -134,7 +140,7 @@ test("server does not expose repository files or secrets", async () => {
     "/.env.example",
     "/server.js",
     "/package.json",
-    "/src/app/layout.tsx",
+    "/app/layout.tsx",
     "/gha_deploy_key",
     "/not-a-real-route",
   ]) {

@@ -1,0 +1,60 @@
+.page {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 2.5rem;
+  min-height: calc(100svh - var(--header));
+  padding-block: 2rem 4rem;
+  text-align: center;
+}
+
+/* 404 with the sun from the logo, almost set, as the zero. The digits are .675em tall and the sun hangs .1em below them. */
+.figure {
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 0.1em;
+  font-family: var(--display);
+  font-stretch: 78%;
+  font-weight: 700;
+  font-size: min(38vw, 19rem);
+  line-height: 0.675;
+}
+.figure span {
+  transform: translateY(0.06em);
+}
+.figure .sun {
+  width: 0.8em;
+  aspect-ratio: 1;
+  margin: 0 0.05em 0 0.07em;
+  border-radius: 50%;
+  background: var(--sunset);
+  transform: translateY(0.1em);
+  mask: linear-gradient(
+    #000 0 45%,
+    #0000 0 46.5%,
+    #000 0 55%,
+    #0000 0 57.5%,
+    #000 0 65%,
+    #0000 0 69%,
+    #000 0 75.5%,
+    #0000 0 81%,
+    #000 0 86.5%,
+    #0000 0 93%,
+    #000 0
+  );
+}
+:global([data-motion]) .figure .sun {
+  animation: rise 1.3s var(--settle) 0.1s backwards;
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.45em);
+  }
+}
+.pages {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 2rem;
+}

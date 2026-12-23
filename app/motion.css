@@ -1,0 +1,240 @@
+/* Everything that moves as a page opens, scrolls or changes.
+   <html data-motion> is set before the first paint, unless the visitor asked for less motion (see lib/motion.ts). */
+
+html[data-motion] {
+  scroll-behavior: smooth;
+}
+
+/* ---- Coming into view. Motion.tsx adds data-seen, and changes it to "done" once the animation is over. ---- */
+
+[data-motion] [data-reveal]:not([data-seen], [data-reveal="own"]) {
+  opacity: 0;
+}
+
+[data-reveal="rise"][data-seen=""] {
+  animation: rise 0.8s var(--settle) var(--delay, 0ms) backwards;
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+}
+
+/* Key headings only, the title of a page and those set into a photo: the sunset passes through the letters. */
+[data-reveal="swipe"] {
+  padding-bottom: 0.14em;
+  margin-bottom: -0.14em;
+}
+[data-reveal="swipe"][data-seen=""] {
+  background: linear-gradient(
+      90deg,
+      var(--text) 0 40%,
+      var(--yellow) 46%,
+      var(--orange) 52%,
+      var(--pink) 58%,
+      #0000 62%
+    )
+    0 0 / 250% 100% no-repeat;
+  background-clip: text;
+  animation: swipe 1.1s var(--sweep) var(--delay, 0ms) backwards;
+}
+@keyframes swipe {
+  from {
+    background-position: 100% 0;
+    color: #0000;
+  }
+  to {
+    background-position: 0 0;
+    color: #0000;
+  }
+}
+
+[data-reveal="fade"][data-seen=""] {
+  animation: fade 1s ease var(--delay, 0ms) backwards;
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Photos move more slowly than the page. Each one is taller than its frame by --deep, and slides through it on the way past. */
+.drift {
+  --deep: 0.34;
+  position: relative;
+}
+.drift img {
+  position: absolute;
+  top: 0;
+  height: calc(100% * (1 + var(--deep)));
+  transform: translateY(calc(-50% * var(--deep) / (1 + var(--deep))));
+}
+@supports (animation-timeline: view()) {
+  [data-motion] .drift img {
+    animation: drift linear both;
+    animation-timeline: view();
+  }
+  @keyframes drift {
+    from {
+      transform: translateY(calc(-100% * var(--deep) / (1 + var(--deep))));
+    }
+    to {
+      transform: none;
+    }
+  }
+}
+
+/* ---- From page to page: seven slats of the sunset pass under the header. Moved by Motion.tsx. ---- */
+
+.sweep {
+  position: fixed;
+  inset: var(--header) 0 0;
+  z-index: 40;
+  display: none;
+  grid-auto-rows: 1fr;
+  overflow: clip;
+}
+.sweep.on {
+  display: grid;
+}
+.sweep i,
+.intro i {
+  background: var(--sunset) 0 calc(var(--n) / 6 * 100%) / 100% 700%;
+}
+.sweep i {
+  margin-bottom: -1px;
+  will-change: transform;
+}
+
+/* ---- The first page of a visit: the sun from the logo comes up, fills the window and leaves as the same slats. ---- */
+
+.intro {
+  display: none;
+}
+[data-intro] .intro {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: block;
+  overflow: clip;
+  visibility: hidden;
+  animation: stay 2.6s;
+} /* out of the way afterwards, even if no script ever runs */
+.intro::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--ground);
+  visibility: hidden;
+  animation: stay 1.71s;
+}
+.intro .sun {
+  --half: min(8.5rem, 27vw);
+  position: absolute;
+  inset: calc(46% - var(--half)) calc(50% - var(--half)) calc(54% - var(--half));
+  display: grid;
+  grid-auto-rows: 1fr;
+  overflow: clip;
+  border-radius: 50%;
+  animation:
+    sunrise 0.85s var(--settle) 0.1s backwards,
+    fill 0.55s cubic-bezier(0.7, 0, 0.25, 1) 1.15s forwards;
+}
+.intro i {
+  margin-bottom: -1px;
+  transform-origin: 50% 100%;
+  animation:
+    cut 1s var(--settle) 0.35s backwards,
+    close 0.35s ease 1.15s forwards,
+    leave 0.6s var(--sweep) calc(1.72s + var(--n) * 30ms) forwards;
+}
+.intro p {
+  position: absolute;
+  inset: calc(46% + min(8.5rem, 27vw) + 1.75rem) 0 auto;
+  max-width: none;
+  text-align: center;
+  font-family: var(--display);
+  font-stretch: 78%;
+  font-weight: 610;
+  font-size: var(--t2);
+  line-height: 1.1;
+  animation:
+    rise 0.7s var(--settle) 0.4s both,
+    away 0.2s ease 1.1s forwards;
+}
+@keyframes stay {
+  from,
+  to {
+    visibility: visible;
+  }
+}
+@keyframes sunrise {
+  from {
+    transform: translateY(60%);
+    opacity: 0;
+  }
+}
+@keyframes cut {
+  from {
+    transform: none;
+  }
+}
+.intro i {
+  transform: scaleY(calc(1 - var(--n) * 0.075));
+}
+@keyframes fill {
+  to {
+    inset: 0;
+    border-radius: 0;
+  }
+}
+@keyframes close {
+  to {
+    transform: none;
+  }
+}
+@keyframes leave {
+  from {
+    transform: none;
+  }
+  to {
+    transform: translateX(101%);
+  }
+}
+@keyframes away {
+  to {
+    opacity: 0;
+  }
+}
+
+@media print {
+  [data-reveal] {
+    opacity: 1 !important;
+    animation: none !important;
+  }
+  .intro,
+  .sweep {
+    display: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  [data-reveal="swipe"][data-seen=""] {
+    animation-name: rise;
+    background: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}

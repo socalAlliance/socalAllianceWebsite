@@ -1,0 +1,2852 @@
+{
+  "total": 355,
+  "seasons": [
+    {
+      "name": "2022-2023 Spin Up",
+      "count": 28,
+      "teams": 10,
+      "winners": 4,
+      "programs": [
+        {
+          "name": "V5RC - HS",
+          "count": 28
+        },
+        {
+          "name": "V5RC - MS",
+          "count": 0
+        },
+        {
+          "name": "VEX U",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "name": "2023-2024 Over Under",
+      "count": 76,
+      "teams": 14,
+      "winners": 13,
+      "programs": [
+        {
+          "name": "V5RC - HS",
+          "count": 76
+        },
+        {
+          "name": "V5RC - MS",
+          "count": 0
+        },
+        {
+          "name": "VEX U",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "name": "2024-2025 High Stakes",
+      "count": 85,
+      "teams": 15,
+      "winners": 15,
+      "programs": [
+        {
+          "name": "V5RC - HS",
+          "count": 69
+        },
+        {
+          "name": "V5RC - MS",
+          "count": 15
+        },
+        {
+          "name": "VEX U",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "2025-2026 Push Back",
+      "count": 108,
+      "teams": 18,
+      "winners": 16,
+      "programs": [
+        {
+          "name": "V5RC - HS",
+          "count": 57
+        },
+        {
+          "name": "V5RC - MS",
+          "count": 42
+        },
+        {
+          "name": "VEX U",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "name": "2026-2027 Override",
+      "count": 58,
+      "teams": 22,
+      "winners": 11,
+      "programs": [
+        {
+          "name": "V5RC - HS",
+          "count": 45
+        },
+        {
+          "name": "V5RC - MS",
+          "count": 13
+        },
+        {
+          "name": "VEX U",
+          "count": 0
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "name": "V5RC - HS",
+      "count": 275
+    },
+    {
+      "name": "V5RC - MS",
+      "count": 70
+    },
+    {
+      "name": "VEX U",
+      "count": 10
+    },
+    {
+      "name": "Unclassified",
+      "count": 0
+    }
+  ],
+  "teams": [
+    {
+      "name": "21A",
+      "count": 0
+    },
+    {
+      "name": "21D",
+      "count": 0
+    },
+    {
+      "name": "21S",
+      "count": 24
+    },
+    {
+      "name": "62A",
+      "count": 6
+    },
+    {
+      "name": "227R",
+      "count": 4
+    },
+    {
+      "name": "334V",
+      "count": 0
+    },
+    {
+      "name": "393A",
+      "count": 2
+    },
+    {
+      "name": "462A",
+      "count": 0
+    },
+    {
+      "name": "471B",
+      "count": 29
+    },
+    {
+      "name": "507A",
+      "count": 22
+    },
+    {
+      "name": "599X",
+      "count": 0
+    },
+    {
+      "name": "599Z",
+      "count": 8
+    },
+    {
+      "name": "652A",
+      "count": 6
+    },
+    {
+      "name": "884A",
+      "count": 7
+    },
+    {
+      "name": "948J",
+      "count": 18
+    },
+    {
+      "name": "1000A",
+      "count": 7
+    },
+    {
+      "name": "1138B",
+      "count": 10
+    },
+    {
+      "name": "1469A",
+      "count": 43
+    },
+    {
+      "name": "1744X",
+      "count": 14
+    },
+    {
+      "name": "2147Z",
+      "count": 6
+    },
+    {
+      "name": "2150A",
+      "count": 18
+    },
+    {
+      "name": "2822D",
+      "count": 6
+    },
+    {
+      "name": "2822F",
+      "count": 1
+    },
+    {
+      "name": "3050W",
+      "count": 1
+    },
+    {
+      "name": "3050X",
+      "count": 6
+    },
+    {
+      "name": "3284B",
+      "count": 6
+    },
+    {
+      "name": "3324B",
+      "count": 15
+    },
+    {
+      "name": "6627S",
+      "count": 7
+    },
+    {
+      "name": "8301D",
+      "count": 13
+    },
+    {
+      "name": "8694V",
+      "count": 7
+    },
+    {
+      "name": "8737S",
+      "count": 3
+    },
+    {
+      "name": "8838A",
+      "count": 6
+    },
+    {
+      "name": "8838D",
+      "count": 20
+    },
+    {
+      "name": "15442X",
+      "count": 0
+    },
+    {
+      "name": "34020A",
+      "count": 8
+    },
+    {
+      "name": "34690A",
+      "count": 8
+    },
+    {
+      "name": "37358A",
+      "count": 0
+    },
+    {
+      "name": "62019A",
+      "count": 1
+    },
+    {
+      "name": "98601C",
+      "count": 4
+    },
+    {
+      "name": "98601X",
+      "count": 1
+    },
+    {
+      "name": "99999D",
+      "count": 2
+    },
+    {
+      "name": "99999P",
+      "count": 6
+    },
+    {
+      "name": "EZ",
+      "count": 7
+    },
+    {
+      "name": "SCA",
+      "count": 2
+    },
+    {
+      "name": "UCR1",
+      "count": 1
+    }
+  ],
+  "events": [
+    {
+      "name": "Worlds",
+      "count": 8
+    },
+    {
+      "name": "Signature",
+      "count": 41
+    },
+    {
+      "name": "Regional",
+      "count": 24
+    }
+  ],
+  "awards": [
+    {
+      "name": "Excellence Award",
+      "count": 62
+    },
+    {
+      "name": "Division Champions",
+      "count": 2
+    },
+    {
+      "name": "Tournament Champions",
+      "count": 89
+    },
+    {
+      "name": "Tournament Finalists",
+      "count": 25
+    },
+    {
+      "name": "Tournament Semifinalists",
+      "count": 2
+    },
+    {
+      "name": "Design Award",
+      "count": 34
+    },
+    {
+      "name": "Robot Skills Champion",
+      "count": 43
+    },
+    {
+      "name": "Robot Skills 2nd Place",
+      "count": 2
+    },
+    {
+      "name": "Innovate Award",
+      "count": 35
+    },
+    {
+      "name": "Think Award",
+      "count": 9
+    },
+    {
+      "name": "Amaze Award",
+      "count": 11
+    },
+    {
+      "name": "Build Award",
+      "count": 13
+    },
+    {
+      "name": "Create Award",
+      "count": 7
+    },
+    {
+      "name": "Judges Award",
+      "count": 13
+    },
+    {
+      "name": "Inspire Award",
+      "count": 2
+    },
+    {
+      "name": "Sportsmanship Award",
+      "count": 6
+    }
+  ],
+  "records": [
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "1469A",
+      "date": "2022-09-24",
+      "event": "OC Robo Bonanza September VEX Spin Up 2022",
+      "href": "https://events.vex.com/RE-VRC-22-7782.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Excellence Award"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "2150A",
+      "date": "2022-10-01",
+      "event": "Mt. SAC LIVE WELCOME BACK $45 Qualifier - VRC Spin up",
+      "href": "https://events.vex.com/RE-VRC-22-9367.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "1469A",
+      "date": "2022-10-08",
+      "event": "OC Robo Bonanza October VEX Spin Up 2022",
+      "href": "https://events.vex.com/RE-VRC-22-7861.html",
+      "kind": "Other",
+      "awards": [
+        "Tournament Champions",
+        "Robot Skills Champion",
+        "Design Award"
+      ]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "948J",
+      "date": "2022-10-15",
+      "event": "Clash in the Canyon - Spin Up",
+      "href": "https://events.vex.com/RE-VRC-22-8458.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "1469A",
+      "date": "2022-10-15",
+      "event": "Clash in the Canyon - Spin Up",
+      "href": "https://events.vex.com/RE-VRC-22-8458.html",
+      "kind": "Other",
+      "awards": ["Robot Skills Champion", "Excellence Award"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "2150A",
+      "date": "2022-10-16",
+      "event": "VRC, 6th Annual Damien Spartan Challenge(HS only)",
+      "href": "https://events.vex.com/RE-VRC-22-9065.html",
+      "kind": "Other",
+      "awards": ["Judges Award"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "948J",
+      "date": "2022-10-29",
+      "event": "14th Chula Vista Tournament",
+      "href": "https://events.vex.com/RE-VRC-22-8580.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "948J",
+      "date": "2022-11-12",
+      "event": "Excalibur Robotics Challenge \"Spin-Up\"",
+      "href": "https://events.vex.com/RE-VRC-22-8165.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "1469A",
+      "date": "2022-11-13",
+      "event": "Downey VEX HS Only Tournament",
+      "href": "https://events.vex.com/RE-VRC-22-8395.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "948J",
+      "date": "2022-11-19",
+      "event": "South San Diego VEX Spin Up",
+      "href": "https://events.vex.com/RE-VRC-22-9021.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "1469A",
+      "date": "2022-12-04",
+      "event": "Supernova Spectacular High School",
+      "href": "https://events.vex.com/RE-VRC-22-7881.html",
+      "kind": "Other",
+      "awards": ["Think Award"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "1469A",
+      "date": "2022-12-11",
+      "event": "HW Challenge HS Only - VRC Spin Up",
+      "href": "https://events.vex.com/RE-VRC-22-8321.html",
+      "kind": "Other",
+      "awards": ["Robot Skills Champion", "Excellence Award"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "2150A",
+      "date": "2022-12-11",
+      "event": "HW Challenge HS Only - VRC Spin Up",
+      "href": "https://events.vex.com/RE-VRC-22-8321.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "1469A",
+      "date": "2023-01-14",
+      "event": "VEX in the Valley I Have A Dream... Invitational Tournament",
+      "href": "https://events.vex.com/RE-VRC-22-9942.html",
+      "kind": "Other",
+      "awards": ["Excellence Award", "Robot Skills Champion"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "3050X",
+      "date": "2023-01-14",
+      "event": "VEX in the Valley I Have A Dream... Invitational Tournament",
+      "href": "https://events.vex.com/RE-VRC-22-9942.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "1469A",
+      "date": "2023-02-11",
+      "event": "VRC Spin Up VEX in the Valley Valentine Day, Blended MS&HS",
+      "href": "https://events.vex.com/RE-VRC-22-8916.html",
+      "kind": "Other",
+      "awards": ["Excellence Award", "Robot Skills Champion"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "1469A",
+      "date": "2023-03-04",
+      "event": "2023 California Region 4 VRC High School Regional Championship - LOS ANGELES",
+      "href": "https://events.vex.com/RE-VRC-22-1027.html",
+      "kind": "Regional",
+      "awards": ["Tournament Semifinalists", "Innovate Award"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "2150A",
+      "date": "2023-03-04",
+      "event": "2023 California Region 4 VRC High School Regional Championship - LOS ANGELES",
+      "href": "https://events.vex.com/RE-VRC-22-1027.html",
+      "kind": "Regional",
+      "awards": ["Create Award"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "948J",
+      "date": "2023-03-11",
+      "event": "2023 California Region 4 VRC High School Regional Championship - SAN DIEGO",
+      "href": "https://events.vex.com/RE-VRC-22-7914.html",
+      "kind": "Regional",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "948J",
+      "date": "2023-04-25",
+      "event": "2023 VEX Robotics World Championship - VEX Robotics Competition High School Event",
+      "href": "https://events.vex.com/RE-VRC-22-9725.html",
+      "kind": "Worlds",
+      "awards": ["Inspire Award"]
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "21D",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "21S",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "334V",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "1138B",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "34690A",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2022-2023 Spin Up",
+      "team": "99999P",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1469A",
+      "date": "2023-08-04",
+      "event": "Mall of America Signature Event: Blended VRC MS/HS",
+      "href": "https://events.vex.com/RE-VRC-23-1524.html",
+      "kind": "Signature",
+      "awards": ["Robot Skills 2nd Place", "Innovate Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1000A",
+      "date": "2023-08-19",
+      "event": "VRC, Robolabs Tournament #1, Blended MS&HS, In-Person, with Standard Judging",
+      "href": "https://events.vex.com/RE-VRC-23-2119.html",
+      "kind": "Other",
+      "awards": ["Judges Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "8301D",
+      "date": "2023-09-09",
+      "event": "2023 Sweetwater District VEX Robotics High School League (Invitational Event)",
+      "href": "https://events.vex.com/RE-VRC-23-1741.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1000A",
+      "date": "2023-09-16",
+      "event": "VRC, Duel in Dublin #1, Blended MS&HS, In-Person, with Standard Judging",
+      "href": "https://events.vex.com/RE-VRC-23-2088.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1000A",
+      "date": "2023-09-23",
+      "event": "Bay Area Over and Under: Tournament #1",
+      "href": "https://events.vex.com/RE-VRC-23-2209.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "948J",
+      "date": "2023-10-14",
+      "event": "15th Chula Vista Tournament",
+      "href": "https://events.vex.com/RE-VRC-23-2638.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "6627S",
+      "date": "2023-10-14",
+      "event": "15th Chula Vista Tournament",
+      "href": "https://events.vex.com/RE-VRC-23-2638.html",
+      "kind": "Other",
+      "awards": ["Think Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1469A",
+      "date": "2023-10-14",
+      "event": "Clash in the Canyon - Black Out Edition -: - 2023 Annular Eclipse -",
+      "href": "https://events.vex.com/RE-VRC-23-2570.html",
+      "kind": "Other",
+      "awards": ["Design Award", "Robot Skills Champion"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "99999P",
+      "date": "2023-10-14",
+      "event": "Clash in the Canyon - Black Out Edition -: - 2023 Annular Eclipse -",
+      "href": "https://events.vex.com/RE-VRC-23-2570.html",
+      "kind": "Other",
+      "awards": ["Tournament Finalists"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1000A",
+      "date": "2023-10-14",
+      "event": "Tri-Valley Tournament #1: VRC, Blended MS&HS, In-Person, with Standard Judging",
+      "href": "https://events.vex.com/RE-VRC-23-2233.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1469A",
+      "date": "2023-10-21",
+      "event": "VRC Over Under Beach Brawl: McBride October",
+      "href": "https://events.vex.com/RE-VRC-23-3045.html",
+      "kind": "Other",
+      "awards": [
+        "Excellence Award",
+        "Tournament Champions",
+        "Robot Skills Champion"
+      ]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "21S",
+      "date": "2023-10-28",
+      "event": "Chaminade Showdown",
+      "href": "https://events.vex.com/RE-VRC-23-3662.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Excellence Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1138B",
+      "date": "2023-10-28",
+      "event": "Chaminade Showdown",
+      "href": "https://events.vex.com/RE-VRC-23-3662.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Amaze Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "34690A",
+      "date": "2023-10-28",
+      "event": "Chaminade Showdown",
+      "href": "https://events.vex.com/RE-VRC-23-3662.html",
+      "kind": "Other",
+      "awards": ["Build Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "8301D",
+      "date": "2023-10-28",
+      "event": "Over Under Legacy Event - October 28",
+      "href": "https://events.vex.com/RE-VRC-23-2874.html",
+      "kind": "Other",
+      "awards": ["Amaze Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "6627S",
+      "date": "2023-11-04",
+      "event": "Bots & Bolts: Whittier VEX Robotics Tournament",
+      "href": "https://events.vex.com/RE-VRC-23-3579.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Judges Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "652A",
+      "date": "2023-11-04",
+      "event": "VEX Victory in the Valley 2023-24 VEX Over Under Tournament: High School and Middle School",
+      "href": "https://events.vex.com/RE-VRC-23-2926.html",
+      "kind": "Other",
+      "awards": [
+        "Tournament Champions",
+        "Robot Skills Champion",
+        "Excellence Award"
+      ]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "2150A",
+      "date": "2023-11-04",
+      "event": "VEX Victory in the Valley 2023-24 VEX Over Under Tournament: High School and Middle School",
+      "href": "https://events.vex.com/RE-VRC-23-2926.html",
+      "kind": "Other",
+      "awards": ["Build Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "3050X",
+      "date": "2023-11-18",
+      "event": "OCSA November Tournament - VRC Over Under",
+      "href": "https://events.vex.com/RE-VRC-23-3297.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1469A",
+      "date": "2023-11-19",
+      "event": "One World Showcase Event @ UC Berkeley",
+      "href": "https://events.vex.com/RE-VRC-23-1923.html",
+      "kind": "Signature",
+      "awards": ["Tournament Finalists", "Amaze Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "21S",
+      "date": "2023-12-03",
+      "event": "Harvard-Westlake Challenge VRC Over Under: High School Only",
+      "href": "https://events.vex.com/RE-VRC-23-2413.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1469A",
+      "date": "2023-12-03",
+      "event": "Harvard-Westlake Challenge VRC Over Under: High School Only",
+      "href": "https://events.vex.com/RE-VRC-23-2413.html",
+      "kind": "Other",
+      "awards": [
+        "Tournament Champions",
+        "Robot Skills Champion",
+        "Excellence Award"
+      ]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "34690A",
+      "date": "2023-12-03",
+      "event": "Harvard-Westlake Challenge VRC Over Under: High School Only",
+      "href": "https://events.vex.com/RE-VRC-23-2413.html",
+      "kind": "Other",
+      "awards": ["Build Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1469A",
+      "date": "2023-12-09",
+      "event": "Excalibur Robotics Challenge 2023 \"Over Under\"",
+      "href": "https://events.vex.com/RE-VRC-23-1811.html",
+      "kind": "Other",
+      "awards": [
+        "Tournament Champions",
+        "Robot Skills Champion",
+        "Excellence Award"
+      ]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "8301D",
+      "date": "2023-12-09",
+      "event": "VRC Over Under Beach Brawl: McBride December High School Only",
+      "href": "https://events.vex.com/RE-VRC-23-3047.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "99999P",
+      "date": "2023-12-09",
+      "event": "VRC Over Under Beach Brawl: McBride December High School Only",
+      "href": "https://events.vex.com/RE-VRC-23-3047.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "34690A",
+      "date": "2023-12-15",
+      "event": "2023-2024 PAS-VEX VRC Signature Event (HS/MS): PASVEX Signature Event 2023 @ HsinChu, Chinese Taipei",
+      "href": "https://events.vex.com/RE-VRC-23-1546.html",
+      "kind": "Signature",
+      "awards": ["Tournament Champions", "Create Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "948J",
+      "date": "2023-12-27",
+      "event": "Hollywood Blockbuster VRC Signature Event (HS/MS)",
+      "href": "https://events.vex.com/RE-VRC-23-1487.html",
+      "kind": "Signature",
+      "awards": ["Judges Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "652A",
+      "date": "2024-01-13",
+      "event": "Ignite the Northwest VRC Signature Event (HS/MS)",
+      "href": "https://events.vex.com/RE-VRC-23-1488.html",
+      "kind": "Signature",
+      "awards": ["Create Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1469A",
+      "date": "2024-01-13",
+      "event": "Ignite the Northwest VRC Signature Event (HS/MS)",
+      "href": "https://events.vex.com/RE-VRC-23-1488.html",
+      "kind": "Signature",
+      "awards": ["Robot Skills Champion", "Judges Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "34690A",
+      "date": "2024-01-14",
+      "event": "Supernova Spectacular High School Tournament",
+      "href": "https://events.vex.com/RE-VRC-23-4298.html",
+      "kind": "Other",
+      "awards": ["Tournament Finalists"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1469A",
+      "date": "2024-01-26",
+      "event": "Rumble In the Rockies Signature Event (HS/MS)",
+      "href": "https://events.vex.com/RE-VRC-23-1492.html",
+      "kind": "Signature",
+      "awards": ["Robot Skills 2nd Place", "Excellence Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "652A",
+      "date": "2024-01-27",
+      "event": "2024 San Diego VEX Robotics Tournament",
+      "href": "https://events.vex.com/RE-VRC-23-1738.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "948J",
+      "date": "2024-01-27",
+      "event": "2024 San Diego VEX Robotics Tournament",
+      "href": "https://events.vex.com/RE-VRC-23-1738.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "6627S",
+      "date": "2024-01-27",
+      "event": "Bots & Bolts II: Part 2: Better, Faster",
+      "href": "https://events.vex.com/RE-VRC-23-4955.html",
+      "kind": "Other",
+      "awards": [
+        "Tournament Champions",
+        "Design Award",
+        "Robot Skills Champion"
+      ]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "99999D",
+      "date": "2024-02-03",
+      "event": "Beach Brawl McBride Over/Under: February 3 High School Only",
+      "href": "https://events.vex.com/RE-VRC-23-3055.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "99999P",
+      "date": "2024-02-03",
+      "event": "Beach Brawl McBride Over/Under: February 3 High School Only",
+      "href": "https://events.vex.com/RE-VRC-23-3055.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "3050X",
+      "date": "2024-02-03",
+      "event": "OCSA Over Under February Tournament",
+      "href": "https://events.vex.com/RE-VRC-23-4362.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1469A",
+      "date": "2024-02-10",
+      "event": "VRC Over Under VEX in the Valley Valentine Day: Blended MS&HS",
+      "href": "https://events.vex.com/RE-VRC-23-2644.html",
+      "kind": "Other",
+      "awards": [
+        "Tournament Champions",
+        "Robot Skills Champion",
+        "Excellence Award"
+      ]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1000A",
+      "date": "2024-02-16",
+      "event": "6th NorCal Silicon Valley Signature Event - VRC Over Under (High School Only): 6th Northern California Silicon Valley High School VRC Signature Event - Season: Over Under (2023-2024)",
+      "href": "https://events.vex.com/RE-VRC-23-1499.html",
+      "kind": "Signature",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "948J",
+      "date": "2024-02-17",
+      "event": "Over the Peninsula: Peninsula High VEX Robotics Competition - High School Only",
+      "href": "https://events.vex.com/RE-VRC-23-3817.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1138B",
+      "date": "2024-02-17",
+      "event": "Over the Peninsula: Peninsula High VEX Robotics Competition - High School Only",
+      "href": "https://events.vex.com/RE-VRC-23-3817.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "652A",
+      "date": "2024-02-18",
+      "event": "AFCEA Pikes Peak Robotics Classic VRC Signature Event (HS/MS)",
+      "href": "https://events.vex.com/RE-VRC-23-1501.html",
+      "kind": "Signature",
+      "awards": ["Create Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1000A",
+      "date": "2024-03-10",
+      "event": "2024 California Region 2 VRC High School Championship - Tracy",
+      "href": "https://events.vex.com/RE-VRC-23-2959.html",
+      "kind": "Regional",
+      "awards": ["Tournament Champions", "Create Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "948J",
+      "date": "2024-03-10",
+      "event": "2024 California Region 4 VRC High School Regional Championship - SAN DIEGO",
+      "href": "https://events.vex.com/RE-VRC-23-5037.html",
+      "kind": "Regional",
+      "awards": ["Excellence Award", "Tournament Finalists"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "99999P",
+      "date": "2024-03-10",
+      "event": "2024 California Region 4 VRC High School Regional Championship - SAN DIEGO",
+      "href": "https://events.vex.com/RE-VRC-23-5037.html",
+      "kind": "Regional",
+      "awards": ["Tournament Finalists"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1469A",
+      "date": "2024-03-16",
+      "event": "2024 California Region 4 VRC High School Regional Championship - LOS ANGELES",
+      "href": "https://events.vex.com/RE-VRC-23-4809.html",
+      "kind": "Regional",
+      "awards": ["Tournament Finalists", "Judges Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "3050X",
+      "date": "2024-03-16",
+      "event": "2024 California Region 4 VRC High School Regional Championship - LOS ANGELES",
+      "href": "https://events.vex.com/RE-VRC-23-4809.html",
+      "kind": "Regional",
+      "awards": ["Build Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "6627S",
+      "date": "2024-03-16",
+      "event": "2024 California Region 4 VRC High School Regional Championship - LOS ANGELES",
+      "href": "https://events.vex.com/RE-VRC-23-4809.html",
+      "kind": "Regional",
+      "awards": ["Tournament Finalists"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "948J",
+      "date": "2024-04-25",
+      "event": "2024 VEX Robotics World Championship - VEX Robotics Competition High School Event",
+      "href": "https://events.vex.com/RE-VRC-23-3690.html",
+      "kind": "Worlds",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "1469A",
+      "date": "2024-04-25",
+      "event": "2024 VEX Robotics World Championship - VEX Robotics Competition High School Event",
+      "href": "https://events.vex.com/RE-VRC-23-3690.html",
+      "kind": "Worlds",
+      "awards": ["Division Champions", "Design Award"]
+    },
+    {
+      "season": "2023-2024 Over Under",
+      "team": "334V",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "507A",
+      "date": "2024-09-14",
+      "event": "2024 SUHSD VEX Robotics HS League (Invitational Event): V5RC : High Stakes",
+      "href": "https://events.vex.com/RE-V5RC-24-5859.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Robot Skills Champion"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "8301D",
+      "date": "2024-09-14",
+      "event": "2024 SUHSD VEX Robotics HS League (Invitational Event): V5RC : High Stakes",
+      "href": "https://events.vex.com/RE-V5RC-24-5859.html",
+      "kind": "Other",
+      "awards": ["Excellence Award", "Tournament Champions"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "21S",
+      "date": "2024-09-29",
+      "event": "Downey VEX Tournament September HS Only: VEX V5 : High Stakes : High School",
+      "href": "https://events.vex.com/RE-V5RC-24-6866.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "884A",
+      "date": "2024-09-29",
+      "event": "Downey VEX Tournament September HS Only: VEX V5 : High Stakes : High School",
+      "href": "https://events.vex.com/RE-V5RC-24-6866.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "3324B",
+      "date": "2024-10-05",
+      "event": "2024 San Diego VEX Seventh Annual Fall Middle School Tournament: V5RC : High Stakes",
+      "href": "https://events.vex.com/RE-V5RC-24-5861.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Amaze Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "884A",
+      "date": "2024-10-05",
+      "event": "Clash in the Canyon: High Stakes : V5RC High School Only",
+      "href": "https://events.vex.com/RE-V5RC-24-5635.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "948J",
+      "date": "2024-10-05",
+      "event": "Clash in the Canyon: High Stakes : V5RC High School Only",
+      "href": "https://events.vex.com/RE-V5RC-24-5635.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "507A",
+      "date": "2024-10-19",
+      "event": "16th Annual Chula Vista Tournament: V5RC : High Stakes : Blended MS/HS",
+      "href": "https://events.vex.com/RE-V5RC-24-6874.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Innovate Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "948J",
+      "date": "2024-10-19",
+      "event": "16th Annual Chula Vista Tournament: V5RC : High Stakes : Blended MS/HS",
+      "href": "https://events.vex.com/RE-V5RC-24-6874.html",
+      "kind": "Other",
+      "awards": ["Tournament Finalists", "Design Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "8301D",
+      "date": "2024-10-19",
+      "event": "Legacy Robotics High Stakes Event Early Season Tournament: Blended MS/HS Tournament",
+      "href": "https://events.vex.com/RE-V5RC-24-6223.html",
+      "kind": "Other",
+      "awards": ["Judges Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "3324B",
+      "date": "2024-10-26",
+      "event": "V5RC, 7th Annual Damien Spartan Challenge: High Stakes / Middle School Only",
+      "href": "https://events.vex.com/RE-V5RC-24-5782.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Innovate Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "2150A",
+      "date": "2024-10-27",
+      "event": "V5RC, 8th Annual Damien Spartan High School Challenge: High Stakes / High School Only",
+      "href": "https://events.vex.com/RE-V5RC-24-5783.html",
+      "kind": "Other",
+      "awards": ["Think Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "3284B",
+      "date": "2024-10-27",
+      "event": "V5RC, 8th Annual Damien Spartan High School Challenge: High Stakes / High School Only",
+      "href": "https://events.vex.com/RE-V5RC-24-5783.html",
+      "kind": "Other",
+      "awards": ["Amaze Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "3284B",
+      "date": "2024-11-09",
+      "event": "Beach Brawl @ McBride :Blended MS/HS: VEX V5 Robotics Competition : High Stakes",
+      "href": "https://events.vex.com/RE-V5RC-24-7744.html",
+      "kind": "Other",
+      "awards": [
+        "Excellence Award",
+        "Tournament Champions",
+        "Robot Skills Champion"
+      ]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "99999P",
+      "date": "2024-11-09",
+      "event": "Beach Brawl @ McBride :Blended MS/HS: VEX V5 Robotics Competition : High Stakes",
+      "href": "https://events.vex.com/RE-V5RC-24-7744.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "507A",
+      "date": "2024-11-10",
+      "event": "Supernova Spectacular High School Tournament: VEX V5 Robotics Competition : High Stakes : High School Only",
+      "href": "https://events.vex.com/RE-V5RC-24-5967.html",
+      "kind": "Other",
+      "awards": ["Think Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "884A",
+      "date": "2024-11-10",
+      "event": "Supernova Spectacular High School Tournament: VEX V5 Robotics Competition : High Stakes : High School Only",
+      "href": "https://events.vex.com/RE-V5RC-24-5967.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "1138B",
+      "date": "2024-11-10",
+      "event": "Supernova Spectacular High School Tournament: VEX V5 Robotics Competition : High Stakes : High School Only",
+      "href": "https://events.vex.com/RE-V5RC-24-5967.html",
+      "kind": "Other",
+      "awards": ["Tournament Finalists"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "8301D",
+      "date": "2024-11-10",
+      "event": "Supernova Spectacular High School Tournament: VEX V5 Robotics Competition : High Stakes : High School Only",
+      "href": "https://events.vex.com/RE-V5RC-24-5967.html",
+      "kind": "Other",
+      "awards": [
+        "Excellence Award",
+        "Robot Skills Champion",
+        "Tournament Finalists"
+      ]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "884A",
+      "date": "2024-11-16",
+      "event": "2024 Excalibur Robotics Challenge: V5RC : High Stakes : Blended MS/HS",
+      "href": "https://events.vex.com/RE-V5RC-24-6484.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "2150A",
+      "date": "2024-11-16",
+      "event": "Bots & Bolts Donut Domination: VEX V5 : High Stakes : High School",
+      "href": "https://events.vex.com/RE-V5RC-24-7217.html",
+      "kind": "Other",
+      "awards": [
+        "Tournament Champions",
+        "Robot Skills Champion",
+        "Innovate Award"
+      ]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "599Z",
+      "date": "2024-11-16",
+      "event": "Rumble in the Jungle: VEX V5 Robotics Competition : High Stakes : HS/MS",
+      "href": "https://events.vex.com/RE-V5RC-24-7284.html",
+      "kind": "Other",
+      "awards": ["Excellence Award", "Tournament Finalists"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "1138B",
+      "date": "2024-11-16",
+      "event": "Rumble in the Jungle: VEX V5 Robotics Competition : High Stakes : HS/MS",
+      "href": "https://events.vex.com/RE-V5RC-24-7284.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "3284B",
+      "date": "2024-11-16",
+      "event": "Rumble in the Jungle: VEX V5 Robotics Competition : High Stakes : HS/MS",
+      "href": "https://events.vex.com/RE-V5RC-24-7284.html",
+      "kind": "Other",
+      "awards": ["Tournament Finalists", "Robot Skills Champion"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "507A",
+      "date": "2024-11-16",
+      "event": "South San Diego High Stakes Tournament: V5RC HS/MS Blended",
+      "href": "https://events.vex.com/RE-V5RC-24-5850.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "948J",
+      "date": "2024-11-16",
+      "event": "South San Diego High Stakes Tournament: V5RC HS/MS Blended",
+      "href": "https://events.vex.com/RE-V5RC-24-5850.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "8301D",
+      "date": "2024-11-16",
+      "event": "South San Diego High Stakes Tournament: V5RC HS/MS Blended",
+      "href": "https://events.vex.com/RE-V5RC-24-5850.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Excellence Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "884A",
+      "date": "2024-11-22",
+      "event": "Speedway High Stakes VEX V5 Robotics Competition Signature Event: High School",
+      "href": "https://events.vex.com/RE-V5RC-24-5636.html",
+      "kind": "Signature",
+      "awards": ["Inspire Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "21S",
+      "date": "2024-11-23",
+      "event": "Chaminade Showdown V5RC High Stakes Tournament: Hosted by Eagle Engineering Team 1138 MS/HS Blended",
+      "href": "https://events.vex.com/RE-V5RC-24-6363.html",
+      "kind": "Other",
+      "awards": ["Amaze Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "507A",
+      "date": "2024-11-23",
+      "event": "Chaminade Showdown V5RC High Stakes Tournament: Hosted by Eagle Engineering Team 1138 MS/HS Blended",
+      "href": "https://events.vex.com/RE-V5RC-24-6363.html",
+      "kind": "Other",
+      "awards": ["Robot Skills Champion", "Think Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "599Z",
+      "date": "2024-11-23",
+      "event": "Chaminade Showdown V5RC High Stakes Tournament: Hosted by Eagle Engineering Team 1138 MS/HS Blended",
+      "href": "https://events.vex.com/RE-V5RC-24-6363.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "62A",
+      "date": "2024-11-25",
+      "event": "Space City VEX V5 Robotics Competition Signature Event: High School",
+      "href": "https://events.vex.com/RE-V5RC-24-5726.html",
+      "kind": "Signature",
+      "awards": ["Sportsmanship Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "3324B",
+      "date": "2024-12-07",
+      "event": "Harvard-Westlake Challenge - MS Only: V5RC : High Stakes",
+      "href": "https://events.vex.com/RE-V5RC-24-6083.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Build Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "62A",
+      "date": "2024-12-08",
+      "event": "Harvard-Westlake Challenge - HS Only: V5RC : High Stakes",
+      "href": "https://events.vex.com/RE-V5RC-24-6084.html",
+      "kind": "Other",
+      "awards": ["Build Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "599Z",
+      "date": "2024-12-08",
+      "event": "Harvard-Westlake Challenge - HS Only: V5RC : High Stakes",
+      "href": "https://events.vex.com/RE-V5RC-24-6084.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Design Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "884A",
+      "date": "2024-12-08",
+      "event": "Harvard-Westlake Challenge - HS Only: V5RC : High Stakes",
+      "href": "https://events.vex.com/RE-V5RC-24-6084.html",
+      "kind": "Other",
+      "awards": ["Excellence Award", "Robot Skills Champion"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "34690A",
+      "date": "2024-12-14",
+      "event": "Beach Brawl @ McBride: VEX V5 Robotics Competition HS/MS blended",
+      "href": "https://events.vex.com/RE-V5RC-24-7745.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Judges Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "99999P",
+      "date": "2024-12-14",
+      "event": "Beach Brawl @ McBride: VEX V5 Robotics Competition HS/MS blended",
+      "href": "https://events.vex.com/RE-V5RC-24-7745.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "3324B",
+      "date": "2025-01-12",
+      "event": "2025 Roundtable Robotics Challenge \"High Stakes\": V5RC : High Stakes : Middle School Only",
+      "href": "https://events.vex.com/RE-V5RC-24-6490.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Innovate Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "21S",
+      "date": "2025-01-18",
+      "event": "Mt. SAC High Stakes with BBQ Sauce: VEX V5 : High Stakes : High School",
+      "href": "https://events.vex.com/RE-V5RC-24-6256.html",
+      "kind": "Other",
+      "awards": ["Design Award", "Tournament Finalists"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "62A",
+      "date": "2025-01-25",
+      "event": "Beach Brawl @ McBride: VEX V5 Robotics Competition HS/MS blended",
+      "href": "https://events.vex.com/RE-V5RC-24-7748.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "3324B",
+      "date": "2025-01-25",
+      "event": "Beach Brawl @ McBride: VEX V5 Robotics Competition HS/MS blended",
+      "href": "https://events.vex.com/RE-V5RC-24-7748.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "34690A",
+      "date": "2025-01-25",
+      "event": "Beach Brawl @ McBride: VEX V5 Robotics Competition HS/MS blended",
+      "href": "https://events.vex.com/RE-V5RC-24-7748.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "UCR1",
+      "date": "2025-02-01",
+      "event": "The Stakes are High: CSUN presents VEX V5 Robotics Competition : High Stakes",
+      "href": "https://events.vex.com/RE-VURC-24-9009.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "3324B",
+      "date": "2025-02-06",
+      "event": "Bots @ Bristol VEX V5 Robotics Competition Signature Event: Middle School",
+      "href": "https://events.vex.com/RE-V5RC-24-5665.html",
+      "kind": "Signature",
+      "awards": ["Tournament Champions", "Excellence Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "2150A",
+      "date": "2025-02-08",
+      "event": "Beach Brawl @ McBride: VEX V5 Robotics Competition High Stakes February 8th",
+      "href": "https://events.vex.com/RE-V5RC-24-9229.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "8301D",
+      "date": "2025-02-13",
+      "event": "SCORE Showdown VEX V5 Robotics Competition Signature Event: Presented by Hyundai at Auburn University - High School",
+      "href": "https://events.vex.com/RE-V5RC-24-5572.html",
+      "kind": "Signature",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "2150A",
+      "date": "2025-02-15",
+      "event": "Over The Peninsula: Peninsula High VEX Robotics Competition - High School Only",
+      "href": "https://events.vex.com/RE-V5RC-24-9114.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "3050X",
+      "date": "2025-02-15",
+      "event": "Over The Peninsula: Peninsula High VEX Robotics Competition - High School Only",
+      "href": "https://events.vex.com/RE-V5RC-24-9114.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "3324B",
+      "date": "2025-02-16",
+      "event": "NorCal Silicon Valley VEX V5 Robotics Competition Signature Event: Middle School",
+      "href": "https://events.vex.com/RE-V5RC-24-5730.html",
+      "kind": "Signature",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "62A",
+      "date": "2025-02-22",
+      "event": "VEX in the Valley High Stakes Valentine Day Tournament: VEX V5 Robotics Competition Blended MS & HS",
+      "href": "https://events.vex.com/RE-V5RC-24-7926.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Innovate Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "507A",
+      "date": "2025-03-01",
+      "event": "San Diego \"High Stakes\" Last Hurrah Open: VEX V5 Robotics Competition Blended",
+      "href": "https://events.vex.com/RE-V5RC-24-8321.html",
+      "kind": "Other",
+      "awards": ["Excellence Award", "Tournament Finalists"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "62A",
+      "date": "2025-03-14",
+      "event": "2025 California Region 4 High School Regional Championship: VEX V5 Robotics Competition | High Stakes",
+      "href": "https://events.vex.com/RE-V5RC-24-7292.html",
+      "kind": "Regional",
+      "awards": ["Tournament Finalists"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "507A",
+      "date": "2025-03-14",
+      "event": "2025 California Region 4 High School Regional Championship: VEX V5 Robotics Competition | High Stakes",
+      "href": "https://events.vex.com/RE-V5RC-24-7292.html",
+      "kind": "Regional",
+      "awards": ["Tournament Semifinalists"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "948J",
+      "date": "2025-03-14",
+      "event": "2025 California Region 4 High School Regional Championship: VEX V5 Robotics Competition | High Stakes",
+      "href": "https://events.vex.com/RE-V5RC-24-7292.html",
+      "kind": "Regional",
+      "awards": ["Build Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "2150A",
+      "date": "2025-03-14",
+      "event": "2025 California Region 4 High School Regional Championship: VEX V5 Robotics Competition | High Stakes",
+      "href": "https://events.vex.com/RE-V5RC-24-7292.html",
+      "kind": "Regional",
+      "awards": ["Create Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "8301D",
+      "date": "2025-03-14",
+      "event": "2025 California Region 4 High School Regional Championship: VEX V5 Robotics Competition | High Stakes",
+      "href": "https://events.vex.com/RE-V5RC-24-7292.html",
+      "kind": "Regional",
+      "awards": ["Judges Award"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "3324B",
+      "date": "2025-03-14",
+      "event": "2025 California Region 4 Middle School Regional Championship: VEX V5 Robotics Competition | High Stakes",
+      "href": "https://events.vex.com/RE-V5RC-24-7329.html",
+      "kind": "Regional",
+      "awards": ["Excellence Award", "Tournament Champions"]
+    },
+    {
+      "season": "2024-2025 High Stakes",
+      "team": "3324B",
+      "date": "2025-05-09",
+      "event": "2025 VEX Robotics World Championship: VEX V5 Robotics Competition Middle School Event",
+      "href": "https://events.vex.com/RE-V5RC-24-8910.html",
+      "kind": "Worlds",
+      "awards": ["Amaze Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "507A",
+      "date": "2025-09-13",
+      "event": "2025 SUHSD VEX Robotics HS League (Invitational Event): VEX V5 Robotics Competition : Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-0406.html",
+      "kind": "Other",
+      "awards": [
+        "Excellence Award",
+        "Tournament Champions",
+        "Robot Skills Champion"
+      ]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "8838D",
+      "date": "2025-09-13",
+      "event": "robotics is ez @ 2025 maker faire orange county - ms: VEX V5 Robotics Competition - push back",
+      "href": "https://events.vex.com/RE-V5RC-25-0816.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "1138B",
+      "date": "2025-09-14",
+      "event": "robotics is ez @ 2025 maker faire orange county - hs: VEX V5 Robotics Competition - push back",
+      "href": "https://events.vex.com/RE-V5RC-25-0810.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "2147Z",
+      "date": "2025-09-26",
+      "event": "Great Planes Signature Event: High School VEX V5 Robotics Competition",
+      "href": "https://events.vex.com/RE-V5RC-25-9933.html",
+      "kind": "Signature",
+      "awards": ["Judges Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "507A",
+      "date": "2025-10-04",
+      "event": "2025 San Diego VEX Eighth Annual MS/HS Open Tournament: VEX V5 Robotics Competition :Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-0407.html",
+      "kind": "Other",
+      "awards": ["Create Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "471B",
+      "date": "2025-10-04",
+      "event": "Stauffer Challenge Tournament October MS Only: VEX V5 Robotics Competition Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-1418.html",
+      "kind": "Other",
+      "awards": [
+        "Tournament Champions",
+        "Robot Skills Champion",
+        "Excellence Award"
+      ]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "34020A",
+      "date": "2025-10-11",
+      "event": "Clash in the Canyon: VEX V5 Robotics Competition: Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-1386.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Innovate Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "471B",
+      "date": "2025-10-18",
+      "event": "8th Annual Damien Spartan Challenge Middle School Only: VEX V5 Robotics Competition | Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-0366.html",
+      "kind": "Other",
+      "awards": ["Excellence Award", "Tournament Champions"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "507A",
+      "date": "2025-10-18",
+      "event": "Chula Vista Otay Ranch Annual Tournament: VEX V5 Robotics Competition : Push Back : Blended MS/HS",
+      "href": "https://events.vex.com/RE-V5RC-25-0409.html",
+      "kind": "Other",
+      "awards": ["Think Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "8838D",
+      "date": "2025-10-25",
+      "event": "Legacy Push Back Tournament: VEX V5 Robotics Competition HS/MS blended",
+      "href": "https://events.vex.com/RE-V5RC-25-1388.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "471B",
+      "date": "2025-11-06",
+      "event": "Air Capital Showdown Middle School Signature Event: Presented by NWI Aerostructures",
+      "href": "https://events.vex.com/RE-V5RC-25-0144.html",
+      "kind": "Signature",
+      "awards": [
+        "Tournament Champions",
+        "Robot Skills Champion",
+        "Excellence Award"
+      ]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "599Z",
+      "date": "2025-11-08",
+      "event": "VEX Victory in the Valley High School and Middle School: VEX V5 Robotics Competition : Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-1807.html",
+      "kind": "Other",
+      "awards": ["Excellence Award", "Tournament Finalists"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "1138B",
+      "date": "2025-11-08",
+      "event": "VEX Victory in the Valley High School and Middle School: VEX V5 Robotics Competition : Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-1807.html",
+      "kind": "Other",
+      "awards": ["Tournament Finalists", "Judges Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "507A",
+      "date": "2025-11-09",
+      "event": "Supernova Spectacular High School Tournament: VEX V5 Robotics Competition : Push Back : High School Only",
+      "href": "https://events.vex.com/RE-V5RC-25-0345.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "98601C",
+      "date": "2025-11-15",
+      "event": "Beach Brawl 11/15 VEX V5 Robotics Competition : Push Back: Beach Brawl @ McBride High School",
+      "href": "https://events.vex.com/RE-V5RC-25-1212.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "21S",
+      "date": "2025-11-15",
+      "event": "Bots & Bolts I: Push Back Showdown: VEX V5 Robotics Competition : Push Back : High School",
+      "href": "https://events.vex.com/RE-V5RC-25-1335.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "2147Z",
+      "date": "2025-11-15",
+      "event": "Bots & Bolts I: Push Back Showdown: VEX V5 Robotics Competition : Push Back : High School",
+      "href": "https://events.vex.com/RE-V5RC-25-1335.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "3050W",
+      "date": "2025-11-15",
+      "event": "Bots & Bolts I: Push Back Showdown: VEX V5 Robotics Competition : Push Back : High School",
+      "href": "https://events.vex.com/RE-V5RC-25-1335.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "34020A",
+      "date": "2025-11-15",
+      "event": "Bots & Bolts I: Push Back Showdown: VEX V5 Robotics Competition : Push Back : High School",
+      "href": "https://events.vex.com/RE-V5RC-25-1335.html",
+      "kind": "Other",
+      "awards": [
+        "Tournament Champions",
+        "Robot Skills Champion",
+        "Innovate Award"
+      ]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "471B",
+      "date": "2025-11-15",
+      "event": "Excalibur Robotics Challenge 2025 \"PUSH BACK\": VEX V5 Robotics Competition",
+      "href": "https://events.vex.com/RE-V5RC-25-0649.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Excellence Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "599Z",
+      "date": "2025-11-15",
+      "event": "Rumble in the Jungle: VEX V5 Robotics Competition : Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-0285.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "507A",
+      "date": "2025-11-15",
+      "event": "South San Diego 10th Annual Tournament- Push Back (Blended HS/MS): VEX V5 Robotics Competition",
+      "href": "https://events.vex.com/RE-V5RC-25-1026.html",
+      "kind": "Other",
+      "awards": ["Robot Skills Champion", "Think Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "2147Z",
+      "date": "2025-11-16",
+      "event": "SoCal Showdown @ McBride: VEX V5 Robotics Competition : Blended MS/HS",
+      "href": "https://events.vex.com/RE-V5RC-25-1249.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "8838D",
+      "date": "2025-11-16",
+      "event": "SoCal Showdown @ McBride: VEX V5 Robotics Competition : Blended MS/HS",
+      "href": "https://events.vex.com/RE-V5RC-25-1249.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Robot Skills Champion"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "471B",
+      "date": "2025-11-23",
+      "event": "One World VEX MS Signature Event @ UC Berkeley: Middle School",
+      "href": "https://events.vex.com/RE-V5RC-25-0054.html",
+      "kind": "Signature",
+      "awards": ["Tournament Finalists"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "99999D",
+      "date": "2025-11-26",
+      "event": "Signature Event Campeonato Internacional de Robótica: y Habilidades STEM 2025-2026 Playa del Carmen",
+      "href": "https://events.vex.com/RE-V5RC-25-0637.html",
+      "kind": "Signature",
+      "awards": ["Sportsmanship Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "8838D",
+      "date": "2025-12-06",
+      "event": "TUSD Push Back (MS Only): VEX V5 Robotics Competition : Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-0869.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Robot Skills Champion", "Think Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "EZ",
+      "date": "2025-12-13",
+      "event": "2025 Push Back at Mt. SAC: VEX U Robotics Competition",
+      "href": "https://events.vex.com/RE-VURC-25-1140.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "21S",
+      "date": "2025-12-13",
+      "event": "Beach Brawl 12/13 @ McBride High School: VEX V5 Robotics Competition HS/MS blended",
+      "href": "https://events.vex.com/RE-V5RC-25-1213.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Judges Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "471B",
+      "date": "2025-12-13",
+      "event": "Harvard-Westlake Challenge - MS Only: VEX V5 Robotics Competition : Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-0727.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Design Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "8838D",
+      "date": "2025-12-13",
+      "event": "Harvard-Westlake Challenge - MS Only: VEX V5 Robotics Competition : Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-0727.html",
+      "kind": "Other",
+      "awards": ["Tournament Finalists", "Robot Skills Champion", "Amaze Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "471B",
+      "date": "2025-12-28",
+      "event": "Diamond in the Desert MS Signature Event: Middle School | The Arizona VEX Signature Event",
+      "href": "https://events.vex.com/RE-V5RC-25-9905.html",
+      "kind": "Signature",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "8838D",
+      "date": "2025-12-28",
+      "event": "Diamond in the Desert MS Signature Event: Middle School | The Arizona VEX Signature Event",
+      "href": "https://events.vex.com/RE-V5RC-25-9905.html",
+      "kind": "Signature",
+      "awards": ["Think Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "1138B",
+      "date": "2025-12-30",
+      "event": "Diamond in the Desert High School Signature Event: High School | The Arizona VEX Signature Event",
+      "href": "https://events.vex.com/RE-V5RC-25-9904.html",
+      "kind": "Signature",
+      "awards": ["Sportsmanship Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "2147Z",
+      "date": "2025-12-30",
+      "event": "Diamond in the Desert High School Signature Event: High School | The Arizona VEX Signature Event",
+      "href": "https://events.vex.com/RE-V5RC-25-9904.html",
+      "kind": "Signature",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "98601C",
+      "date": "2026-01-10",
+      "event": "Roundtable Robotics Challenge 2026 \"Push Back\"",
+      "href": "https://events.vex.com/RE-V5RC-25-0654.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "471B",
+      "date": "2026-01-17",
+      "event": "robotics is ez @ discovery cube oc - ms: VEX V5 Robotics Competition - Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-3630.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "8838D",
+      "date": "2026-01-17",
+      "event": "robotics is ez @ discovery cube oc - ms: VEX V5 Robotics Competition - Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-3630.html",
+      "kind": "Other",
+      "awards": ["Excellence Award", "Robot Skills Champion"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "EZ",
+      "date": "2026-01-18",
+      "event": "Gear Slingers Open 2026: VEX U Tournament",
+      "href": "https://events.vex.com/RE-VURC-25-0016.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "21S",
+      "date": "2026-01-18",
+      "event": "robotics is ez @ discovery cube oc - hs: VEX V5 Robotics Competition - Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-3628.html",
+      "kind": "Other",
+      "awards": ["Amaze Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "507A",
+      "date": "2026-01-24",
+      "event": "2026 San Diego 11th Annual VEX Robotics Tournament: VEX V5 Robotics Competition : Push Back : Blended MS/HS",
+      "href": "https://events.vex.com/RE-V5RC-25-0410.html",
+      "kind": "Other",
+      "awards": [
+        "Excellence Award",
+        "Tournament Champions",
+        "Robot Skills Champion"
+      ]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "1138B",
+      "date": "2026-01-24",
+      "event": "Bots & Bolts III: Push Back Alliance Push: VEX V5 Robotics Competition : Push Back : High School",
+      "href": "https://events.vex.com/RE-V5RC-25-2315.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "2147Z",
+      "date": "2026-01-24",
+      "event": "Bots & Bolts III: Push Back Alliance Push: VEX V5 Robotics Competition : Push Back : High School",
+      "href": "https://events.vex.com/RE-V5RC-25-2315.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "34020A",
+      "date": "2026-01-24",
+      "event": "Bots & Bolts III: Push Back Alliance Push: VEX V5 Robotics Competition : Push Back : High School",
+      "href": "https://events.vex.com/RE-V5RC-25-2315.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "34020A",
+      "date": "2026-01-25",
+      "event": "Bots & Bolts IV: Final Push: VEX V5 Robotics Competition : Push Back : High School",
+      "href": "https://events.vex.com/RE-V5RC-25-3810.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Design Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "98601C",
+      "date": "2026-01-25",
+      "event": "JROTC National Championship @ The Kalahari Classic: VEX V5 Robotics Competition",
+      "href": "https://events.vex.com/RE-V5RC-25-0198.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "21S",
+      "date": "2026-01-27",
+      "event": "Knight City Challenge \"Push Back\": VEX V5 Robotics Competition : Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-1417.html",
+      "kind": "Other",
+      "awards": [
+        "Tournament Champions",
+        "Robot Skills Champion",
+        "Innovate Award"
+      ]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "62019A",
+      "date": "2026-01-27",
+      "event": "Knight City Challenge \"Push Back\": VEX V5 Robotics Competition : Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-1417.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "21S",
+      "date": "2026-01-31",
+      "event": "Beach Brawl 1/31: Beach Brawl @ McBride",
+      "href": "https://events.vex.com/RE-V5RC-25-1935.html",
+      "kind": "Other",
+      "awards": ["Excellence Award", "Tournament Champions"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "2150A",
+      "date": "2026-01-31",
+      "event": "Beach Brawl 1/31: Beach Brawl @ McBride",
+      "href": "https://events.vex.com/RE-V5RC-25-1935.html",
+      "kind": "Other",
+      "awards": ["Robot Skills Champion"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "EZ",
+      "date": "2026-01-31",
+      "event": "California Baptist University VEXU Open 2026",
+      "href": "https://events.vex.com/RE-VURC-25-0879.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "8838D",
+      "date": "2026-01-31",
+      "event": "TUSD V5RC Extravaganza - Invitational: VEX V5 Robotics Competition : Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-0871.html",
+      "kind": "Other",
+      "awards": [
+        "Tournament Finalists",
+        "Robot Skills Champion",
+        "Innovate Award"
+      ]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "471B",
+      "date": "2026-02-01",
+      "event": "AFCEA PIKES PEAK ROBOTICS CLASSIC: Middle School",
+      "href": "https://events.vex.com/RE-V5RC-25-0243.html",
+      "kind": "Signature",
+      "awards": ["Excellence Award", "Tournament Champions"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "2150A",
+      "date": "2026-02-01",
+      "event": "Beach Brawl 2/1 VEX V5 Robotics Competition: Beach Brawl @ McBride",
+      "href": "https://events.vex.com/RE-V5RC-25-1936.html",
+      "kind": "Other",
+      "awards": ["Robot Skills Champion", "Excellence Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "8838D",
+      "date": "2026-02-07",
+      "event": "Valley School Vex Robotics Showdown MS Only: VEX V5 Robotics Competition - Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-2054.html",
+      "kind": "Other",
+      "awards": ["Tournament Finalists", "Excellence Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "471B",
+      "date": "2026-02-13",
+      "event": "Bots @ Bristol VEX V5 Robotics Competition Signature Event: Middle School",
+      "href": "https://events.vex.com/RE-V5RC-25-0191.html",
+      "kind": "Signature",
+      "awards": ["Excellence Award", "Tournament Champions"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "EZ",
+      "date": "2026-02-14",
+      "event": "2026 Push Back at Mt. SAC: VURC Robotics Compeitition",
+      "href": "https://events.vex.com/RE-VURC-25-1141.html",
+      "kind": "Other",
+      "awards": [
+        "Tournament Champions",
+        "Design Award",
+        "Robot Skills Champion"
+      ]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "21S",
+      "date": "2026-02-14",
+      "event": "Beach Brawl @ McBride 2/14 MS&HS: VEX V5 Robotics Competition : Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-1952.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "2150A",
+      "date": "2026-02-14",
+      "event": "Over The Peninsula: Peninsula High VEX V5 Robotics Competition",
+      "href": "https://events.vex.com/RE-V5RC-25-3221.html",
+      "kind": "Other",
+      "awards": ["Robot Skills Champion"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "3050X",
+      "date": "2026-02-14",
+      "event": "Over The Peninsula: Peninsula High VEX V5 Robotics Competition",
+      "href": "https://events.vex.com/RE-V5RC-25-3221.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "2147Z",
+      "date": "2026-02-27",
+      "event": "California Region 4 2026 High School ERC: VEX V5 Robotics Competition :Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-1926.html",
+      "kind": "Regional",
+      "awards": ["Build Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "2150A",
+      "date": "2026-02-27",
+      "event": "California Region 4 2026 High School ERC: VEX V5 Robotics Competition :Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-1926.html",
+      "kind": "Regional",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "471B",
+      "date": "2026-02-27",
+      "event": "California Region 4 2026 Middle School ERC: VEX V5 Robotics Competition :Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-1925.html",
+      "kind": "Regional",
+      "awards": ["Tournament Finalists"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "8838D",
+      "date": "2026-02-27",
+      "event": "California Region 4 2026 Middle School ERC: VEX V5 Robotics Competition :Push Back",
+      "href": "https://events.vex.com/RE-V5RC-25-1925.html",
+      "kind": "Regional",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "EZ",
+      "date": "2026-03-07",
+      "event": "robotics is ez @ rolling robots - college",
+      "href": "https://events.vex.com/RE-VURC-25-3623.html",
+      "kind": "Other",
+      "awards": ["Robot Skills Champion"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "SCA",
+      "date": "2026-03-07",
+      "event": "robotics is ez @ rolling robots - college",
+      "href": "https://events.vex.com/RE-VURC-25-3623.html",
+      "kind": "Other",
+      "awards": ["Excellence Award", "Tournament Champions"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "471B",
+      "date": "2026-03-19",
+      "event": "2026 CREATE U.S. Open Robotics Tournament- V5RC Middle School: VEX V5 Robotics Competition MIDDLE SCHOOL",
+      "href": "https://events.vex.com/RE-V5RC-25-0404.html",
+      "kind": "Other",
+      "awards": ["Excellence Award", "Tournament Champions"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "2150A",
+      "date": "2026-04-21",
+      "event": "2026 VEX Robotics World Championship: VEX V5 Robotics Competition High School Event",
+      "href": "https://events.vex.com/RE-V5RC-26-4025.html",
+      "kind": "Worlds",
+      "awards": ["Build Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "98601C",
+      "date": "2026-04-21",
+      "event": "2026 VEX Robotics World Championship: VEX V5 Robotics Competition High School Event",
+      "href": "https://events.vex.com/RE-V5RC-26-4025.html",
+      "kind": "Worlds",
+      "awards": ["Build Award"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "8838D",
+      "date": "2026-04-25",
+      "event": "2026 VEX Robotics World Championship: VEX V5 Robotics Competition Middle School Event",
+      "href": "https://events.vex.com/RE-V5RC-26-4026.html",
+      "kind": "Worlds",
+      "awards": ["Division Champions"]
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "599X",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "3050X",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2025-2026 Push Back",
+      "team": "3284B",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "227R",
+      "date": "2026-08-06",
+      "event": "University of North Dakota Signature at the Mall of America: VEX V5 Robotics Competition, High School Presented by the College of Engineering and Mines",
+      "href": "https://events.vex.com/RE-V5RC-26-4244.html",
+      "kind": "Signature",
+      "awards": ["Sportsmanship Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "8694V",
+      "date": "2026-08-06",
+      "event": "University of North Dakota Signature at the Mall of America: VEX V5 Robotics Competition, High School Presented by the College of Engineering and Mines",
+      "href": "https://events.vex.com/RE-V5RC-26-4244.html",
+      "kind": "Signature",
+      "awards": ["Tournament Finalists"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "21S",
+      "date": "2026-09-12",
+      "event": "Maker Faire OC - MS/HS - Day 1 - robotics is ez: VEX V5 Robotics Competition - Override",
+      "href": "https://events.vex.com/RE-V5RC-26-4530.html",
+      "kind": "Other",
+      "awards": ["Amaze Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "471B",
+      "date": "2026-09-12",
+      "event": "Maker Faire OC - MS/HS - Day 1 - robotics is ez: VEX V5 Robotics Competition - Override",
+      "href": "https://events.vex.com/RE-V5RC-26-4530.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "1744X",
+      "date": "2026-09-12",
+      "event": "Maker Faire OC - MS/HS - Day 1 - robotics is ez: VEX V5 Robotics Competition - Override",
+      "href": "https://events.vex.com/RE-V5RC-26-4530.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "8694V",
+      "date": "2026-09-12",
+      "event": "Maker Faire OC - MS/HS - Day 1 - robotics is ez: VEX V5 Robotics Competition - Override",
+      "href": "https://events.vex.com/RE-V5RC-26-4530.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "21S",
+      "date": "2026-09-13",
+      "event": "Maker Faire OC - MS/HS - Day 2 - robotics is ez: VEX V5 Robotics Competition - Override",
+      "href": "https://events.vex.com/RE-V5RC-26-4531.html",
+      "kind": "Other",
+      "awards": ["Amaze Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "227R",
+      "date": "2026-09-13",
+      "event": "Maker Faire OC - MS/HS - Day 2 - robotics is ez: VEX V5 Robotics Competition - Override",
+      "href": "https://events.vex.com/RE-V5RC-26-4531.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "471B",
+      "date": "2026-09-18",
+      "event": "Speedway: Override VEX V5 Blended Signature Event: VEX V5 Robotics Competition, Presented by the Chrysalis Global Foundation",
+      "href": "https://events.vex.com/RE-V5RC-26-4359.html",
+      "kind": "Signature",
+      "awards": ["Tournament Champions", "Build Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "21S",
+      "date": "2026-10-01",
+      "event": "Great Planes Signature Event: High School VEX V5 Robotics Competition",
+      "href": "https://events.vex.com/RE-V5RC-26-4813.html",
+      "kind": "Signature",
+      "awards": ["Sportsmanship Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "2822D",
+      "date": "2026-10-03",
+      "event": "Stauffer Challenge Tournament October MS Only: VEX V5 Robotics Competition Override",
+      "href": "https://events.vex.com/RE-V5RC-26-4817.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "21S",
+      "date": "2026-10-10",
+      "event": "Rumble in the Desert: VEX V5 Robotics Competition : Override",
+      "href": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-26-65992.html",
+      "kind": "Other",
+      "awards": ["Tournament Finalists"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "471B",
+      "date": "2026-10-10",
+      "event": "Rumble in the Desert: VEX V5 Robotics Competition : Override",
+      "href": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-26-65992.html",
+      "kind": "Other",
+      "awards": ["Tournament Finalists", "Excellence Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "1744X",
+      "date": "2026-10-10",
+      "event": "Rumble in the Desert: VEX V5 Robotics Competition : Override",
+      "href": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-26-65992.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "8838A",
+      "date": "2026-10-17",
+      "event": "2026 San Diego VEX Ninth Annual MS Only Open Tournament: VEX V5 Robotics Competition :Override",
+      "href": "https://events.vex.com/RE-V5RC-26-4307.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "1744X",
+      "date": "2026-10-17",
+      "event": "Beach Brawl @ McBride High School: VEX V5 Robotics Competition Override",
+      "href": "https://events.vex.com/RE-V5RC-26-4982.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Design Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "8694V",
+      "date": "2026-10-17",
+      "event": "Beach Brawl @ McBride High School: VEX V5 Robotics Competition Override",
+      "href": "https://events.vex.com/RE-V5RC-26-4982.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "21S",
+      "date": "2026-10-18",
+      "event": "starting is ez - MS/HS Blended: VEX V5 Robotics Competition - Override",
+      "href": "https://events.vex.com/RE-V5RC-26-5052.html",
+      "kind": "Other",
+      "awards": [
+        "Excellence Award",
+        "Tournament Champions",
+        "Robot Skills Champion"
+      ]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "227R",
+      "date": "2026-10-18",
+      "event": "starting is ez - MS/HS Blended: VEX V5 Robotics Competition - Override",
+      "href": "https://events.vex.com/RE-V5RC-26-5052.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Build Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "1744X",
+      "date": "2026-10-18",
+      "event": "starting is ez - MS/HS Blended: VEX V5 Robotics Competition - Override",
+      "href": "https://events.vex.com/RE-V5RC-26-5052.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "8737S",
+      "date": "2026-10-18",
+      "event": "starting is ez - MS/HS Blended: VEX V5 Robotics Competition - Override",
+      "href": "https://events.vex.com/RE-V5RC-26-5052.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "8838A",
+      "date": "2026-10-18",
+      "event": "starting is ez - MS/HS Blended: VEX V5 Robotics Competition - Override",
+      "href": "https://events.vex.com/RE-V5RC-26-5052.html",
+      "kind": "Other",
+      "awards": ["Judges Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "8694V",
+      "date": "2026-10-24",
+      "event": "Legacy Robotics Override Tournament: VEX V5 Robotics Competition: Override - MS & HS Blended Tournament",
+      "href": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-26-65591.html",
+      "kind": "Other",
+      "awards": ["Robot Skills Champion"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "2822D",
+      "date": "2026-11-07",
+      "event": "Stauffer Challenge Tournament November MS Only: VEX V5 Robotics Competition Override",
+      "href": "https://events.vex.com/RE-V5RC-26-4903.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "8737S",
+      "date": "2026-11-08",
+      "event": "Override at Cal Poly Pomona: VEX V5 Robotics Competition",
+      "href": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-26-66324.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "1744X",
+      "date": "2026-11-08",
+      "event": "Supernova Spectacular High School Tournament: VEX V5 Robotics Competition : Override : High School Only",
+      "href": "https://events.vex.com/RE-V5RC-26-5240.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Innovate Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "8694V",
+      "date": "2026-11-08",
+      "event": "Supernova Spectacular High School Tournament: VEX V5 Robotics Competition : Override : High School Only",
+      "href": "https://events.vex.com/RE-V5RC-26-5240.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "1744X",
+      "date": "2026-11-14",
+      "event": "Beach Brawl @ McBride High School: VEX V5 Robotics Competition Override",
+      "href": "https://events.vex.com/RE-V5RC-26-4983.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Innovate Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "393A",
+      "date": "2026-11-14",
+      "event": "Bots & Bolts I: Pin Play: VEX V5 Robotics Competition : Override : High School",
+      "href": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-26-65599.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Robot Skills Champion"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "471B",
+      "date": "2026-11-14",
+      "event": "Excalibur Robotics Challenge 2026 - \"Override\": VEX V5 Robotics Competition",
+      "href": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-26-65786.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "8694V",
+      "date": "2026-11-14",
+      "event": "Excalibur Robotics Challenge 2026 - \"Override\": VEX V5 Robotics Competition",
+      "href": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-26-65786.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Robot Skills Champion"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "8838A",
+      "date": "2026-11-14",
+      "event": "Excalibur Robotics Challenge 2026 - \"Override\": VEX V5 Robotics Competition",
+      "href": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-26-65786.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "98601X",
+      "date": "2026-11-15",
+      "event": "Beach Brawl @ McBride High School: VEX V5 Robotics Competition Override",
+      "href": "https://events.vex.com/RE-V5RC-26-4984.html",
+      "kind": "Other",
+      "awards": ["Innovate Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "1744X",
+      "date": "2026-11-15",
+      "event": "Bots & Bolts II: Pin-ception: VEX V5 Robotics Competition : Override : High School",
+      "href": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-26-65603.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "1744X",
+      "date": "2026-11-21",
+      "event": "One World VEX Robotics HS Signature Event @ UC Berkeley: VEX V5 Robotics Competition Override High School",
+      "href": "https://events.vex.com/RE-V5RC-26-4557.html",
+      "kind": "Signature",
+      "awards": ["Sportsmanship Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "2822D",
+      "date": "2026-11-21",
+      "event": "Rumble in the Jungle: A V5 Override Competition",
+      "href": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-26-66673.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "2822F",
+      "date": "2026-11-21",
+      "event": "Rumble in the Jungle: A V5 Override Competition",
+      "href": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-26-66673.html",
+      "kind": "Other",
+      "awards": ["Design Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "8737S",
+      "date": "2026-11-21",
+      "event": "Rumble in the Jungle: A V5 Override Competition",
+      "href": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-26-66673.html",
+      "kind": "Other",
+      "awards": ["Excellence Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "1744X",
+      "date": "2026-12-02",
+      "event": "Knight City Friendly - Override: VEX V5 Robotics Competition",
+      "href": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-26-66519.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions", "Robot Skills Champion"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "471B",
+      "date": "2026-12-03",
+      "event": "WAVE at WPI Signature Event: VEX V5 Robotics Competition - Override",
+      "href": "https://events.vex.com/RE-V5RC-26-5280.html",
+      "kind": "Signature",
+      "awards": ["Build Award"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "2822D",
+      "date": "2026-12-04",
+      "event": "Griffiths Gauntlet – December Invitational MS Only: VEX V5 Robotics Competition Override",
+      "href": "https://events.vex.com/RE-V5RC-26-4905.html",
+      "kind": "Other",
+      "awards": [
+        "Excellence Award",
+        "Tournament Champions",
+        "Robot Skills Champion"
+      ]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "8838A",
+      "date": "2026-12-05",
+      "event": "TUSD MS Override: VEX V5 Robotics Competition",
+      "href": "https://events.vex.com/RE-V5RC-26-5387.html",
+      "kind": "Other",
+      "awards": ["Excellence Award", "Tournament Champions"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "1744X",
+      "date": "2026-12-12",
+      "event": "Beach Brawl @ McBride High School: VEX V5 Robotics Competition Override",
+      "href": "https://events.vex.com/RE-V5RC-26-4985.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "8838A",
+      "date": "2026-12-19",
+      "event": "5.0 MS VEX Battle: Los Angeles_OVERRIDE: VEX V5 Robotics Competition",
+      "href": "https://events.vex.com/robot-competitions/vex-robotics-competition/RE-V5RC-26-4597.html",
+      "kind": "Other",
+      "awards": ["Tournament Champions"]
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "21A",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "462A",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "599X",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "948J",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "3050W",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "3050X",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "15442X",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "37358A",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "98601C",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "99999D",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    },
+    {
+      "season": "2026-2027 Override",
+      "team": "SCA",
+      "date": "",
+      "event": "Event not listed",
+      "href": "",
+      "kind": "",
+      "awards": []
+    }
+  ]
+}

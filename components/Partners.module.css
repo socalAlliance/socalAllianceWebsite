@@ -1,0 +1,101 @@
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+}
+.window {
+  position: relative;
+  margin-top: 1.5rem;
+  padding-block: 0.75rem 1rem;
+  overflow-x: clip;
+} /* relative keeps the hidden link text inside when it scrolls */
+.track {
+  display: flex;
+  width: max-content;
+  animation: along 60s linear infinite;
+}
+.window:hover .track,
+.window:focus-within .track,
+.paused .track {
+  animation-play-state: paused;
+}
+/* With the keyboard, stand still and scroll to the partner in focus. */
+.window:has(:focus-visible) {
+  overflow-x: auto;
+}
+.window:has(:focus-visible) .track {
+  animation: none;
+}
+.set {
+  display: flex;
+  padding: 0;
+  list-style: none;
+}
+.set li {
+  padding-right: 1rem;
+}
+.tile {
+  position: relative;
+  border: 4px solid var(--tier);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  overflow: clip;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  width: clamp(14rem, 24vw, max(21rem, 18vw));
+  height: clamp(12.5rem, 17vw, 15rem);
+  padding: 1rem 1.25rem 0.85rem;
+  background: var(--raised);
+  border-radius: var(--radius);
+  text-decoration: none;
+}
+.tile img {
+  place-self: center;
+  width: auto;
+  max-width: 70%;
+  height: clamp(5rem, 7.5vw, 6.5rem);
+  object-fit: contain;
+  transition: transform 0.6s var(--settle);
+}
+.label {
+  font-size: var(--t5);
+  line-height: 1.4;
+  font-weight: 600;
+}
+.label small {
+  display: block;
+  text-transform: capitalize;
+  color: var(--quiet);
+  font-size: 0.82rem;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .tile:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px #0006;
+  }
+  .tile:hover img {
+    transform: scale(1.07);
+  }
+}
+@keyframes along {
+  to {
+    transform: translateX(calc(-100% / 3));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    animation: none;
+  }
+  .window {
+    overflow-x: auto;
+    padding-inline: var(--side);
+  }
+  .set[aria-hidden],
+  .head button {
+    display: none;
+  }
+}

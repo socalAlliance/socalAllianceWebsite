@@ -1,0 +1,248 @@
+/* The sun from the logo, cut into one slice for each thing that is compared, with V5RC on its left and VEX U on its right.
+   --above is how far a slice lies below the top of the sun. The cuts widen on the way down. */
+.compare {
+  --tall: clamp(6rem, 6.6vw, 7.25rem);
+  --cut: 0.3rem;
+  --sun: calc(5 * var(--tall) + 10 * var(--cut));
+}
+.compare table,
+.compare tbody {
+  display: block;
+}
+.compare td,
+.compare th {
+  padding: 0;
+}
+.title,
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--sun) minmax(0, 1fr);
+  column-gap: var(--gap);
+  align-items: center;
+}
+.title {
+  margin-bottom: 1.25rem;
+  font-size: var(--t1);
+}
+.title span:nth-child(1) {
+  text-align: end;
+}
+.title span:nth-child(2) {
+  font-size: var(--t3);
+  text-align: center;
+  color: var(--quiet);
+}
+
+.row {
+  --above: calc(
+    var(--row) * var(--tall) + var(--row) * (var(--row) + 1) / 2 * var(--cut)
+  );
+  min-height: var(--tall);
+}
+.row + .row {
+  margin-top: calc(var(--row) * var(--cut));
+}
+.row th {
+  grid-area: 1 / 2;
+  align-self: stretch;
+  position: relative;
+  isolation: isolate;
+  clip-path: inset(0);
+  display: grid;
+  place-items: center;
+  color: #0c090a;
+  font-size: var(--t3);
+  font-weight: 620;
+  line-height: 1.2;
+  transition: transform 0.55s var(--settle);
+}
+.row th::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  top: calc(-1 * var(--above));
+  width: var(--sun);
+  height: var(--sun);
+  border-radius: 50%;
+  background: var(--sunset);
+}
+
+/* The values follow the curve: further in beside the narrow slices at the top and the bottom. */
+.row td {
+  transition:
+    transform 0.55s var(--settle),
+    color 0.3s ease;
+  text-wrap: balance;
+}
+.row td:nth-of-type(1) {
+  grid-area: 1 / 1;
+  text-align: end;
+  margin-right: calc(-1 * var(--in, 0rem));
+}
+.row td:nth-of-type(2) {
+  grid-area: 1 / 3;
+  margin-left: calc(-1 * var(--in, 0rem));
+}
+.row:nth-child(1),
+.row:nth-child(5) {
+  --in: calc(var(--sun) * 0.09);
+}
+.row:nth-child(2),
+.row:nth-child(4) {
+  --in: calc(var(--sun) * 0.015);
+}
+.figure {
+  font-family: var(--display);
+  font-stretch: 78%;
+  font-weight: 700;
+  font-size: var(--t1);
+  line-height: 1;
+  font-variant-numeric: lining-nums;
+}
+.phrase {
+  font-family: var(--display);
+  font-stretch: 78%;
+  font-weight: 610;
+  font-size: var(--t2);
+  line-height: 1.1;
+}
+.sentence {
+  line-height: 1.45;
+}
+
+.both {
+  display: grid;
+  justify-items: center;
+  gap: 0.375rem;
+  margin-top: 2.5rem;
+  text-align: center;
+}
+.both th {
+  color: var(--quiet);
+  font-weight: 500;
+}
+.both td {
+  max-width: 24em;
+  font-family: var(--display);
+  font-stretch: 78%;
+  font-weight: 610;
+  font-size: var(--t3);
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+/* The slices open from the middle, one after the other. */
+:global([data-motion]) .row:not([data-seen]) {
+  opacity: 0;
+}
+:global([data-motion]) .row[data-seen] th {
+  animation: open 1s var(--settle) var(--delay, 0ms) backwards;
+}
+:global([data-motion]) .row[data-seen] td {
+  animation: part 0.9s var(--settle) calc(var(--delay, 0ms) + 0.2s) backwards;
+}
+.row td:nth-of-type(1) {
+  --from: 3rem;
+  --out: -1rem;
+}
+.row td:nth-of-type(2) {
+  --from: -3rem;
+  --out: 1rem;
+}
+@keyframes open {
+  from {
+    transform: scaleX(0);
+  }
+}
+@keyframes part {
+  from {
+    opacity: 0;
+    transform: translateX(var(--from));
+  }
+}
+
+.row:nth-child(1) {
+  --tone: var(--yellow);
+}
+.row:nth-child(2) {
+  --tone: color-mix(in srgb, var(--yellow), var(--orange));
+}
+.row:nth-child(3) {
+  --tone: var(--orange);
+}
+.row:nth-child(4) {
+  --tone: color-mix(in srgb, var(--orange), var(--pink));
+}
+.row:nth-child(5) {
+  --tone: var(--pink);
+}
+@media (hover: hover) {
+  .row:hover th {
+    transform: scale(1.05);
+  }
+  .row:hover td {
+    transform: translateX(var(--out));
+    color: var(--tone);
+  }
+}
+
+/* Without room beside the sun, its slices move apart and carry the values between them. The title stays in view as column heads. */
+@media (max-width: 70em) {
+  .compare {
+    --tall: min(4rem, (100vw - 2 * var(--side)) / 5);
+    --cut: 0rem;
+  }
+  .title {
+    position: sticky;
+    top: var(--header);
+    z-index: 2;
+    margin-bottom: 0;
+    padding-block: 0.75rem;
+    background: var(--ground);
+    font-size: var(--t2);
+  }
+  .title,
+  .row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2.5rem;
+  }
+  .title span:nth-child(2) {
+    position: absolute;
+    left: 50%;
+    translate: -50%;
+  }
+  .row {
+    row-gap: 0.875rem;
+  }
+  .row + .row {
+    margin-top: 1.75rem;
+  }
+  .row th {
+    grid-area: 1 / 1 / 2 / 3;
+    justify-self: center;
+    width: var(--sun);
+    height: var(--tall);
+    font-size: var(--t4);
+  }
+  .row td:nth-of-type(1) {
+    grid-area: 2 / 1;
+    margin: 0;
+  }
+  .row td:nth-of-type(2) {
+    grid-area: 2 / 2;
+    margin: 0;
+  }
+  .phrase {
+    font-size: var(--t3);
+  }
+  .figure:nth-of-type(1) {
+    margin-right: 0.75rem;
+  }
+  .figure:nth-of-type(2) {
+    margin-left: 0.75rem;
+  }
+  .row td {
+    align-self: start;
+  }
+}

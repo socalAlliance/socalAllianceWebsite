@@ -1,0 +1,257 @@
+.page > * + * {
+  margin-top: var(--section);
+}
+
+/* Opening: photo and words fill the first screen together, whatever its height. */
+.opening {
+  display: flex;
+  flex-direction: column;
+  min-height: min(100svh - var(--header), 62vw + 24rem);
+}
+.picture {
+  position: relative;
+  flex: 1 1 15rem;
+  min-height: max(15rem, 31vw);
+  overflow: clip;
+  container-type: size;
+}
+.picture img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 58%;
+}
+@supports (animation-timeline: view()) {
+  :global([data-motion]) .picture img {
+    animation: linger linear both;
+    animation-timeline: view();
+    animation-range: exit;
+  }
+  @keyframes linger {
+    to {
+      transform: translateY(34%);
+    }
+  }
+}
+
+/* The slices of the logo's sun sink through the photo, thicker and pinker on the way, like those in the sun on the About page. */
+.lines i {
+  --start: 0.56;
+  --way: 0.45;
+  --at: calc((var(--line) + 0.5) / 6);
+  position: absolute;
+  inset: 0 0 auto;
+  height: 10.5cqh;
+  background: var(--pink);
+  transform-origin: 50% 0;
+  transform: translateY(calc(100cqh * (var(--start) + var(--way) * var(--at))))
+    scaleY(var(--at));
+  animation: sink 27s linear calc(var(--at) * -27s) infinite;
+}
+.lines i::before,
+.lines i::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  animation: 27s linear calc(var(--at) * -27s) infinite;
+}
+.lines i::before {
+  background: var(--orange);
+  opacity: min(1, 2 - 2 * var(--at));
+  animation-name: past-orange;
+}
+.lines i::after {
+  background: var(--yellow);
+  opacity: max(0, 1 - 2 * var(--at));
+  animation-name: past-yellow;
+}
+@keyframes sink {
+  from {
+    transform: translateY(calc(100cqh * var(--start))) scaleY(0);
+  }
+  to {
+    transform: translateY(calc(100cqh * (var(--start) + var(--way)))) scaleY(1);
+  }
+}
+@keyframes past-orange {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes past-yellow {
+  0% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lines i,
+  .lines i::before,
+  .lines i::after {
+    animation: none;
+  }
+}
+
+.words {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, clamp(23rem, 35vw, 33rem));
+  gap: 1.5rem clamp(2rem, 6vw, 6rem);
+  align-items: start;
+  width: 100%;
+  padding-block: clamp(1.75rem, 4svh, 3rem) clamp(2rem, 5svh, 3.5rem);
+}
+.words h1 {
+  max-width: 10.5em;
+}
+.words span {
+  display: inline-block;
+}
+.words :global(.actions) {
+  margin-top: 1.5rem;
+}
+
+/* Facts */
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(5rem, 1fr));
+  gap: 2rem var(--gap);
+  padding: 0;
+}
+.facts div {
+  display: grid;
+  justify-items: start;
+  align-content: start;
+}
+.facts dt {
+  order: 2;
+  margin-top: 0.5rem;
+  line-height: 1.35;
+  color: var(--quiet);
+}
+.facts dd {
+  font-family: var(--display);
+  font-stretch: 78%;
+  font-weight: 700;
+  font-size: var(--t1);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.facts dd span {
+  display: inline-block;
+}
+.facts div:nth-child(1) dd {
+  color: var(--yellow);
+}
+.facts div:nth-child(2) dd {
+  color: var(--orange);
+}
+.facts div:nth-child(3) dd {
+  color: var(--pink);
+}
+
+/* How it started */
+.flag {
+  --deep: 0.3;
+}
+.flag img {
+  object-position: 60% 50%;
+}
+
+/* What is on, and what is new */
+.news {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: var(--section) clamp(2rem, 5vw, 6rem);
+  align-items: start;
+}
+
+/* Close: the photo runs off the right edge, the words are cut into its left. */
+.close {
+  --panel: min(51vw, calc(var(--edge) + 26rem + var(--pad)));
+}
+.group {
+  --deep: 0.2;
+}
+.group img {
+  object-position: 100% 100%;
+}
+
+@media (min-width: 821px) {
+  .flag {
+    min-width: 0;
+    min-height: clamp(34rem, 44vw, 42rem);
+  }
+  .group {
+    justify-self: end;
+    width: calc(100% - var(--panel) + 9vw);
+    height: max(22rem, calc((100vw - var(--panel)) * 0.68));
+  }
+}
+@media (min-width: 821px) and (max-width: 1100px) {
+  .words {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 21rem);
+    column-gap: 1.5rem;
+  }
+}
+@media (max-width: 820px) {
+  .words,
+  .news {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .flag img {
+    object-position: 70% 50%;
+  }
+  .group {
+    --deep: 0.1;
+    height: max(78vw, 21.5rem);
+  }
+}
+@media (max-width: 600px) {
+  .opening {
+    min-height: calc(100svh - var(--header));
+  }
+  .picture img {
+    object-position: 58% 60%;
+  }
+}
+@media (max-width: 600px) and (max-height: 700px) {
+  .picture {
+    flex-basis: 11rem;
+    min-height: 11rem;
+  }
+  .words {
+    row-gap: 1rem;
+    padding-block: 1.25rem 1.5rem;
+  }
+  .words :global(.actions) {
+    margin-top: 1rem;
+  }
+}
+.facts {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.facts div:last-child {
+  position: relative;
+}
+.facts div:last-child a:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.facts div:last-child a:hover {
+  color: var(--yellow);
+}
+@media (max-width: 46em) {
+  .facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

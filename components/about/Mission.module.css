@@ -1,0 +1,135 @@
+/* The words follow the curve of a sun that runs off the right edge of the page.
+   --tuck is the lowest part of the sun, where the photo may slide in under the curve. */
+.mission {
+  --sun: clamp(34rem, 66vw, 68rem);
+  --tuck: calc(var(--sun) * 0.28);
+  overflow: clip;
+  isolation: isolate;
+}
+.flow {
+  display: flow-root;
+  padding-top: 1.5rem;
+}
+.sun {
+  float: right;
+  z-index: -1;
+  margin: 0 calc((100% - 100vw) / 2 - var(--sun) * 0.2) calc(-1 * var(--tuck))
+    3.5rem;
+  shape-outside: circle(50%) border-box;
+  shape-margin: 3.5rem;
+}
+.flow h1 {
+  padding-top: clamp(1.5rem, 3vw, 3.5rem);
+  font-size: clamp(3.25rem, 1.2rem + 7.4vw, 9rem);
+  line-height: 0.95;
+}
+.lead {
+  margin-top: 1.75rem;
+  font-size: clamp(1.1875rem, 0.9rem + 0.75vw, 1.625rem);
+  line-height: 1.42;
+}
+.promise {
+  margin-top: 1.15em;
+}
+.donate {
+  margin-block: 1.75rem 2.25rem;
+}
+
+.photo {
+  --glide: 4rem;
+  aspect-ratio: 1.39;
+  float: left;
+  clear: both;
+  width: 40vw;
+  max-width: 48rem;
+  margin-top: 2rem;
+}
+/* The presenter fills this photo up to its top edge, so it moves as a whole instead of inside its frame. */
+@supports (animation-timeline: view()) {
+  :global([data-motion]) .photo img {
+    animation: glide linear both;
+    animation-timeline: view();
+  }
+  :global([data-motion]) .photo {
+    overflow: visible;
+  }
+  :global([data-motion]) .photo img {
+    border-radius: inherit;
+  }
+  @keyframes glide {
+    from {
+      transform: translateY(var(--glide));
+    }
+    to {
+      transform: translateY(calc(-1 * var(--glide)));
+    }
+  }
+}
+.more {
+  clear: right;
+  overflow: hidden;
+  padding: calc(var(--tuck) + clamp(2.5rem, 4vw, 4rem)) 0 0
+    clamp(2rem, 5vw, 5rem);
+}
+
+@media (max-width: 1279px) {
+  .mission {
+    --sun: clamp(28rem, 60vw, 48rem);
+    --tuck: 0rem;
+  }
+  .photo {
+    margin-top: 3rem;
+  }
+  .more {
+    padding-top: 3rem;
+  }
+}
+
+@media (max-width: 820px) {
+  .mission {
+    --sun: clamp(17rem, 84vw, 34rem);
+  }
+  .flow {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--gap);
+    padding-top: 0.75rem;
+  }
+  .flow > * {
+    grid-column: 1 / -1;
+  }
+  .sun {
+    grid-row: 1;
+    justify-self: end;
+    margin: 0 calc(-1 * var(--side) - var(--sun) * 0.3) 0 0;
+  }
+  .flow h1 {
+    grid-row: 1;
+    align-self: end;
+    max-width: min-content;
+    padding: 0;
+  }
+  .donate {
+    justify-self: start;
+  }
+  .flow > .photo {
+    --glide: 1.5rem;
+    grid-column: 1;
+    width: 100%;
+    margin-top: 2.5rem;
+  }
+  .flow > .more {
+    grid-column: 2;
+    padding: 2.25rem 0 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .flow > .photo,
+  .flow > .more {
+    grid-column: 1 / -1;
+  }
+  .flow > .more {
+    padding-top: 2rem;
+  }
+}
